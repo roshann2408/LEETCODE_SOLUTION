@@ -22,6 +22,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 ## Array
 |  |
 | ------- |
+| [0945-minimum-increment-to-make-array-unique](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [1024-video-stitching](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1024-video-stitching) |
 | [1458-max-dot-product-of-two-subsequences](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1458-max-dot-product-of-two-subsequences) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
@@ -49,6 +50,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 ## Greedy
 |  |
 | ------- |
+| [0945-minimum-increment-to-make-array-unique](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [1024-video-stitching](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1024-video-stitching) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1974-minimum-time-to-type-word-using-special-typewriter) |
@@ -74,12 +76,14 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 ## Sorting
 |  |
 | ------- |
+| [0945-minimum-increment-to-make-array-unique](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [3024-type-of-triangle](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3024-type-of-triangle) |
 | [3397-maximum-number-of-distinct-elements-after-operations](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3397-maximum-number-of-distinct-elements-after-operations) |
 ## Counting
 |  |
 | ------- |
+| [0945-minimum-increment-to-make-array-unique](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 ## String
 |  |
