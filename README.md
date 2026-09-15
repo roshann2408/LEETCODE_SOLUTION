@@ -23,6 +23,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 ## Array
 |  |
 | ------- |
+| [0221-maximal-square](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0221-maximal-square) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [1024-video-stitching](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1024-video-stitching) |
 | [1458-max-dot-product-of-two-subsequences](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1458-max-dot-product-of-two-subsequences) |
@@ -40,6 +41,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 |  |
 | ------- |
 | [0072-edit-distance](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0072-edit-distance) |
+| [0221-maximal-square](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0221-maximal-square) |
 | [1024-video-stitching](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1024-video-stitching) |
 | [1278-palindrome-partitioning-iii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1278-palindrome-partitioning-iii) |
 | [1458-max-dot-product-of-two-subsequences](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1458-max-dot-product-of-two-subsequences) |
@@ -104,6 +106,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 ## Matrix
 |  |
 | ------- |
+| [0221-maximal-square](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0221-maximal-square) |
 | [2257-count-unguarded-cells-in-the-grid](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2257-count-unguarded-cells-in-the-grid) |
 ## Polygons
 |  |
