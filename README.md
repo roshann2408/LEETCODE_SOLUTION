@@ -24,6 +24,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 |  |
 | ------- |
 | [0221-maximal-square](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0221-maximal-square) |
+| [0300-longest-increasing-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0300-longest-increasing-subsequence) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [1024-video-stitching](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1024-video-stitching) |
 | [1458-max-dot-product-of-two-subsequences](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1458-max-dot-product-of-two-subsequences) |
@@ -42,6 +43,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | ------- |
 | [0072-edit-distance](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0072-edit-distance) |
 | [0221-maximal-square](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0221-maximal-square) |
+| [0300-longest-increasing-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0300-longest-increasing-subsequence) |
 | [1024-video-stitching](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1024-video-stitching) |
 | [1278-palindrome-partitioning-iii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1278-palindrome-partitioning-iii) |
 | [1458-max-dot-product-of-two-subsequences](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1458-max-dot-product-of-two-subsequences) |
@@ -120,4 +122,12 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 |  |
 | ------- |
 | [0836-rectangle-overlap](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0836-rectangle-overlap) |
+## Binary Search
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0300-longest-increasing-subsequence) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
