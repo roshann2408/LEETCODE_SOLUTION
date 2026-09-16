@@ -32,6 +32,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1458-max-dot-product-of-two-subsequences](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1458-max-dot-product-of-two-subsequences) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [1646-get-maximum-in-generated-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1646-get-maximum-in-generated-array) |
+| [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2257-count-unguarded-cells-in-the-grid](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2257-count-unguarded-cells-in-the-grid) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2559-count-vowel-strings-in-ranges) |
@@ -52,6 +53,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1024-video-stitching](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1024-video-stitching) |
 | [1278-palindrome-partitioning-iii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1278-palindrome-partitioning-iii) |
 | [1458-max-dot-product-of-two-subsequences](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1458-max-dot-product-of-two-subsequences) |
+| [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [1745-palindrome-partitioning-iv](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1745-palindrome-partitioning-iv) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3176-find-the-maximum-length-of-a-good-subsequence-i](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3176-find-the-maximum-length-of-a-good-subsequence-i) |
@@ -65,6 +67,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0945-minimum-increment-to-make-array-unique](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [1024-video-stitching](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1024-video-stitching) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
+| [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1974-minimum-time-to-type-word-using-special-typewriter) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2789-largest-element-in-an-array-after-merge-operations](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2789-largest-element-in-an-array-after-merge-operations) |
@@ -134,6 +137,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0300-longest-increasing-subsequence) |
+| [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
