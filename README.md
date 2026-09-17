@@ -14,6 +14,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0231-power-of-two) |
+| [0898-bitwise-ors-of-subarrays](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0898-bitwise-ors-of-subarrays) |
 | [3566-partition-array-into-two-equal-product-subsets](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3566-partition-array-into-two-equal-product-subsets) |
 ## Recursion
 |  |
@@ -27,6 +28,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0221-maximal-square](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0221-maximal-square) |
 | [0300-longest-increasing-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0300-longest-increasing-subsequence) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0673-number-of-longest-increasing-subsequence) |
+| [0898-bitwise-ors-of-subarrays](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0898-bitwise-ors-of-subarrays) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [0955-delete-columns-to-make-sorted-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0955-delete-columns-to-make-sorted-ii) |
 | [0960-delete-columns-to-make-sorted-iii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0960-delete-columns-to-make-sorted-iii) |
@@ -53,6 +55,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0221-maximal-square](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0221-maximal-square) |
 | [0300-longest-increasing-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0300-longest-increasing-subsequence) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0673-number-of-longest-increasing-subsequence) |
+| [0898-bitwise-ors-of-subarrays](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0898-bitwise-ors-of-subarrays) |
 | [0960-delete-columns-to-make-sorted-iii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0960-delete-columns-to-make-sorted-iii) |
 | [1024-video-stitching](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1024-video-stitching) |
 | [1278-palindrome-partitioning-iii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1278-palindrome-partitioning-iii) |
