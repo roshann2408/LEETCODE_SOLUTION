@@ -89,6 +89,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1646-get-maximum-in-generated-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1646-get-maximum-in-generated-array) |
 | [2257-count-unguarded-cells-in-the-grid](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2257-count-unguarded-cells-in-the-grid) |
 | [3271-hash-divided-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3271-hash-divided-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Hash Table
 |  |
 | ------- |
@@ -121,6 +122,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2559-count-vowel-strings-in-ranges) |
 | [3271-hash-divided-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3271-hash-divided-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Two Pointers
 |  |
 | ------- |
@@ -160,4 +162,8 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 |  |
 | ------- |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0673-number-of-longest-increasing-subsequence) |
+## Stack
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
