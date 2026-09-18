@@ -1,23 +1,16 @@
 class Solution {
 public:
-    int solve(vector<int>& nums, int i, int mid, vector<int>& dp) {
-        if(i >= nums.size())
-            return 0;
+    int solve(vector<int>& nums, int k, int mid) {
+            
+            int count=0;
 
-        if(dp[i] != -1)
-            return dp[i];
-
-        // skip
-        int skip = solve(nums, i + 1, mid, dp);
-
-        int rob = 0;
-
-        // rob only if capability allows it
-        if(nums[i] <= mid) {
-            rob = 1 + solve(nums, i + 2, mid, dp);
-        }
-
-        return dp[i] = max(rob, skip);
+            for(int i=0;i<nums.size();i++) {
+                if(nums[i]<=mid) {
+                    count++;
+                    i++;
+                }
+            }
+            return count>=k;
     }
 
     int minCapability(vector<int>& nums, int k) {
@@ -27,9 +20,7 @@ public:
         while(low < high) {
             int mid = low + (high - low) / 2;
 
-            vector<int> dp(nums.size(), -1);
-
-            if(solve(nums, 0, mid, dp) >= k) {
+            if(solve(nums, k,mid)) {
                 high = mid;
             }
             else {
