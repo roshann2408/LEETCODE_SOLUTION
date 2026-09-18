@@ -40,6 +40,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [1691-maximum-height-by-stacking-cuboids](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1691-maximum-height-by-stacking-cuboids) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1752-check-if-array-is-sorted-and-rotated) |
+| [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2134-minimum-swaps-to-group-all-1s-together-ii) |
 | [2257-count-unguarded-cells-in-the-grid](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2257-count-unguarded-cells-in-the-grid) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2560-house-robber-iv](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2560-house-robber-iv) |
@@ -179,4 +180,8 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 |  |
 | ------- |
 | [1654-minimum-jumps-to-reach-home](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1654-minimum-jumps-to-reach-home) |
+## Sliding Window
+|  |
+| ------- |
+| [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2134-minimum-swaps-to-group-all-1s-together-ii) |
 <!---LeetCode Topics End-->
