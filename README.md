@@ -10,6 +10,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0342-power-of-four](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0342-power-of-four) |
 | [0486-predict-the-winner](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0486-predict-the-winner) |
 | [0836-rectangle-overlap](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0836-rectangle-overlap) |
+| [1922-count-good-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1922-count-good-numbers) |
 | [3024-type-of-triangle](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3024-type-of-triangle) |
 | [3560-find-minimum-log-transportation-cost](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3560-find-minimum-log-transportation-cost) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -26,6 +27,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0231-power-of-two](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0342-power-of-four) |
 | [0486-predict-the-winner](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0486-predict-the-winner) |
+| [1922-count-good-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1922-count-good-numbers) |
 | [3483-unique-3-digit-even-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3483-unique-3-digit-even-numbers) |
 | [3566-partition-array-into-two-equal-product-subsets](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3566-partition-array-into-two-equal-product-subsets) |
 ## Array
