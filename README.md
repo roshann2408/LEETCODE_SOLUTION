@@ -12,6 +12,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0836-rectangle-overlap](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0836-rectangle-overlap) |
 | [1922-count-good-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1922-count-good-numbers) |
 | [3024-type-of-triangle](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3024-type-of-triangle) |
+| [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3560-find-minimum-log-transportation-cost](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3560-find-minimum-log-transportation-cost) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -70,6 +71,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [3397-maximum-number-of-distinct-elements-after-operations](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3397-maximum-number-of-distinct-elements-after-operations) |
 | [3483-unique-3-digit-even-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3483-unique-3-digit-even-numbers) |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3487-maximum-unique-subarray-sum-after-deletion) |
+| [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3566-partition-array-into-two-equal-product-subsets](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3566-partition-array-into-two-equal-product-subsets) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3788-maximum-score-of-a-split](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3788-maximum-score-of-a-split) |
