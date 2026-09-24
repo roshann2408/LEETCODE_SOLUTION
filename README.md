@@ -56,6 +56,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1691-maximum-height-by-stacking-cuboids](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1691-maximum-height-by-stacking-cuboids) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1920-build-array-from-permutation](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1920-build-array-from-permutation) |
+| [2121-intervals-between-identical-elements](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2121-intervals-between-identical-elements) |
 | [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2134-minimum-swaps-to-group-all-1s-together-ii) |
 | [2257-count-unguarded-cells-in-the-grid](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2257-count-unguarded-cells-in-the-grid) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2559-count-vowel-strings-in-ranges) |
@@ -136,6 +137,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [1540-can-convert-string-in-k-moves](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1540-can-convert-string-in-k-moves) |
 | [1654-minimum-jumps-to-reach-home](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1654-minimum-jumps-to-reach-home) |
+| [2121-intervals-between-identical-elements](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2121-intervals-between-identical-elements) |
 | [3176-find-the-maximum-length-of-a-good-subsequence-i](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3176-find-the-maximum-length-of-a-good-subsequence-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3483-unique-3-digit-even-numbers) |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3487-maximum-unique-subarray-sum-after-deletion) |
@@ -189,6 +191,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 ## Prefix Sum
 |  |
 | ------- |
+| [2121-intervals-between-identical-elements](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2121-intervals-between-identical-elements) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2559-count-vowel-strings-in-ranges) |
 | [3788-maximum-score-of-a-split](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3788-maximum-score-of-a-split) |
 ## Geometry
