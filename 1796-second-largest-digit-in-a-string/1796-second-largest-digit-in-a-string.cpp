@@ -2,19 +2,20 @@ class Solution {
 public:
     int secondHighest(string s) {
         set<int> st;
+        vector<int> v;
 
         for (char c : s) {
-            if (isdigit(c)) {
+            if (isdigit(c))
                 st.insert(c - '0');
-            }
         }
 
-        if (st.size() < 2) return -1;
+        for (int x : st)
+            v.push_back(x);
 
-        auto it = st.end();
-        --it;
-        --it;
+        sort(v.begin(), v.end());
 
-        return *it;
+        if (v.size() < 2) return -1;
+
+        return v[v.size() - 2];
     }
 };
