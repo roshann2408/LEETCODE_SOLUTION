@@ -38,6 +38,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0041-first-missing-positive](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0041-first-missing-positive) |
 | [0221-maximal-square](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0221-maximal-square) |
 | [0300-longest-increasing-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0300-longest-increasing-subsequence) |
+| [0446-arithmetic-slices-ii-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0446-arithmetic-slices-ii-subsequence) |
 | [0486-predict-the-winner](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0486-predict-the-winner) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0898-bitwise-ors-of-subarrays](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0898-bitwise-ors-of-subarrays) |
@@ -82,6 +83,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0072-edit-distance](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0072-edit-distance) |
 | [0221-maximal-square](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0221-maximal-square) |
 | [0300-longest-increasing-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0300-longest-increasing-subsequence) |
+| [0446-arithmetic-slices-ii-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0446-arithmetic-slices-ii-subsequence) |
 | [0486-predict-the-winner](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0486-predict-the-winner) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0898-bitwise-ors-of-subarrays](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0898-bitwise-ors-of-subarrays) |
