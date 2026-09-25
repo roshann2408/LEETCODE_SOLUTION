@@ -68,6 +68,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2943-maximize-area-of-square-hole-in-grid](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2943-maximize-area-of-square-hole-in-grid) |
 | [3024-type-of-triangle](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3024-type-of-triangle) |
 | [3176-find-the-maximum-length-of-a-good-subsequence-i](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3176-find-the-maximum-length-of-a-good-subsequence-i) |
+| [3351-sum-of-good-subsequences](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3351-sum-of-good-subsequences) |
 | [3397-maximum-number-of-distinct-elements-after-operations](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3397-maximum-number-of-distinct-elements-after-operations) |
 | [3483-unique-3-digit-even-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3483-unique-3-digit-even-numbers) |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3487-maximum-unique-subarray-sum-after-deletion) |
@@ -99,6 +100,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2560-house-robber-iv](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2560-house-robber-iv) |
 | [3176-find-the-maximum-length-of-a-good-subsequence-i](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3176-find-the-maximum-length-of-a-good-subsequence-i) |
+| [3351-sum-of-good-subsequences](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3351-sum-of-good-subsequences) |
 ## Longest Common Subsequence
 |  |
 | ------- |
@@ -144,6 +146,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2121-intervals-between-identical-elements](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2121-intervals-between-identical-elements) |
 | [2670-find-the-distinct-difference-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2670-find-the-distinct-difference-array) |
 | [3176-find-the-maximum-length-of-a-good-subsequence-i](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3176-find-the-maximum-length-of-a-good-subsequence-i) |
+| [3351-sum-of-good-subsequences](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3351-sum-of-good-subsequences) |
 | [3483-unique-3-digit-even-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3483-unique-3-digit-even-numbers) |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3487-maximum-unique-subarray-sum-after-deletion) |
 ## Sorting
