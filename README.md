@@ -67,6 +67,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2560-house-robber-iv](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2560-house-robber-iv) |
+| [2576-find-the-maximum-number-of-marked-indices](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2576-find-the-maximum-number-of-marked-indices) |
 | [2670-find-the-distinct-difference-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2670-find-the-distinct-difference-array) |
 | [2789-largest-element-in-an-array-after-merge-operations](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2789-largest-element-in-an-array-after-merge-operations) |
 | [2943-maximize-area-of-square-hole-in-grid](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2943-maximize-area-of-square-hole-in-grid) |
@@ -124,6 +125,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1974-minimum-time-to-type-word-using-special-typewriter) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2560-house-robber-iv](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2560-house-robber-iv) |
+| [2576-find-the-maximum-number-of-marked-indices](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2576-find-the-maximum-number-of-marked-indices) |
 | [2789-largest-element-in-an-array-after-merge-operations](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2789-largest-element-in-an-array-after-merge-operations) |
 | [3106-lexicographically-smallest-string-after-operations-with-constraint](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3106-lexicographically-smallest-string-after-operations-with-constraint) |
 | [3397-maximum-number-of-distinct-elements-after-operations](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3397-maximum-number-of-distinct-elements-after-operations) |
@@ -166,6 +168,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1626-best-team-with-no-conflicts](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1626-best-team-with-no-conflicts) |
 | [1691-maximum-height-by-stacking-cuboids](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1691-maximum-height-by-stacking-cuboids) |
 | [1798-maximum-number-of-consecutive-values-you-can-make](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1798-maximum-number-of-consecutive-values-you-can-make) |
+| [2576-find-the-maximum-number-of-marked-indices](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2576-find-the-maximum-number-of-marked-indices) |
 | [2943-maximize-area-of-square-hole-in-grid](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2943-maximize-area-of-square-hole-in-grid) |
 | [3024-type-of-triangle](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3024-type-of-triangle) |
 | [3397-maximum-number-of-distinct-elements-after-operations](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3397-maximum-number-of-distinct-elements-after-operations) |
@@ -199,6 +202,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | ------- |
 | [0925-long-pressed-name](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0925-long-pressed-name) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [2576-find-the-maximum-number-of-marked-indices](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2576-find-the-maximum-number-of-marked-indices) |
 ## Matrix
 |  |
 | ------- |
@@ -225,6 +229,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0300-longest-increasing-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0300-longest-increasing-subsequence) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [2560-house-robber-iv](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2560-house-robber-iv) |
+| [2576-find-the-maximum-number-of-marked-indices](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2576-find-the-maximum-number-of-marked-indices) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
