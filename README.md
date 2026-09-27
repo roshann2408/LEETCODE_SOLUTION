@@ -11,6 +11,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0486-predict-the-winner](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0486-predict-the-winner) |
 | [0836-rectangle-overlap](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0836-rectangle-overlap) |
 | [1922-count-good-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1922-count-good-numbers) |
+| [2396-strictly-palindromic-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2396-strictly-palindromic-number) |
 | [3024-type-of-triangle](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3024-type-of-triangle) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3560-find-minimum-log-transportation-cost](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3560-find-minimum-log-transportation-cost) |
@@ -202,6 +203,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 |  |
 | ------- |
 | [0925-long-pressed-name](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0925-long-pressed-name) |
+| [2396-strictly-palindromic-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2396-strictly-palindromic-number) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2576-find-the-maximum-number-of-marked-indices](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2576-find-the-maximum-number-of-marked-indices) |
 ## Matrix
@@ -302,4 +304,8 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 |  |
 | ------- |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+## Brainteaser
+|  |
+| ------- |
+| [2396-strictly-palindromic-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2396-strictly-palindromic-number) |
 <!---LeetCode Topics End-->
