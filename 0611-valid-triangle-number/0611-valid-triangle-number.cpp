@@ -6,24 +6,18 @@ public:
 
         int cnt = 0;
 
-        for (int i = 0; i < n - 2; i++) {
-            for (int j = i + 1; j < n - 1; j++) {
+        for (int k = n - 1; k >= 2; k--) {
+            int i = 0;
+            int j = k - 1;
 
-                int target = nums[i] + nums[j];
-
-                // first index k where nums[k] >= target
-                int low = j + 1;
-                int high = n - 1;
-
-                while (low <= high) {
-                    int mid = low + (high - low) / 2;
-
-                    if (nums[mid] < target)
-                        low = mid + 1;
-                    else
-                        high = mid - 1;
+            while (i < j) {
+                if (nums[i] + nums[j] > nums[k]) {
+                    cnt += j - i;
+                    j--;
+                } 
+                else {
+                    i++;
                 }
-                cnt += (high - j);
             }
         }
 
