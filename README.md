@@ -55,6 +55,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1031-maximum-sum-of-two-non-overlapping-subarrays](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1031-maximum-sum-of-two-non-overlapping-subarrays) |
 | [1053-previous-permutation-with-one-swap](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1053-previous-permutation-with-one-swap) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
+| [1301-number-of-paths-with-max-score](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1301-number-of-paths-with-max-score) |
 | [1436-destination-city](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1436-destination-city) |
 | [1458-max-dot-product-of-two-subsequences](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1458-max-dot-product-of-two-subsequences) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
@@ -106,6 +107,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1031-maximum-sum-of-two-non-overlapping-subarrays](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1031-maximum-sum-of-two-non-overlapping-subarrays) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1278-palindrome-partitioning-iii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1278-palindrome-partitioning-iii) |
+| [1301-number-of-paths-with-max-score](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1301-number-of-paths-with-max-score) |
 | [1458-max-dot-product-of-two-subsequences](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1458-max-dot-product-of-two-subsequences) |
 | [1553-minimum-number-of-days-to-eat-n-oranges](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1553-minimum-number-of-days-to-eat-n-oranges) |
 | [1626-best-team-with-no-conflicts](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1626-best-team-with-no-conflicts) |
@@ -226,6 +228,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 |  |
 | ------- |
 | [0221-maximal-square](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0221-maximal-square) |
+| [1301-number-of-paths-with-max-score](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1301-number-of-paths-with-max-score) |
 | [2257-count-unguarded-cells-in-the-grid](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2257-count-unguarded-cells-in-the-grid) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 ## Polygons
