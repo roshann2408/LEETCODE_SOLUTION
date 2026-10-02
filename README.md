@@ -73,6 +73,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2257-count-unguarded-cells-in-the-grid](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2257-count-unguarded-cells-in-the-grid) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
+| [2435-paths-in-matrix-whose-sum-is-divisible-by-k](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2435-paths-in-matrix-whose-sum-is-divisible-by-k) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2560-house-robber-iv](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2560-house-robber-iv) |
 | [2575-find-the-divisibility-array-of-a-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2575-find-the-divisibility-array-of-a-string) |
@@ -117,6 +118,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1691-maximum-height-by-stacking-cuboids](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1691-maximum-height-by-stacking-cuboids) |
 | [1745-palindrome-partitioning-iv](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1745-palindrome-partitioning-iv) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2435-paths-in-matrix-whose-sum-is-divisible-by-k](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2435-paths-in-matrix-whose-sum-is-divisible-by-k) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2560-house-robber-iv](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2560-house-robber-iv) |
 | [3176-find-the-maximum-length-of-a-good-subsequence-i](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3176-find-the-maximum-length-of-a-good-subsequence-i) |
@@ -234,6 +236,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1301-number-of-paths-with-max-score](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1301-number-of-paths-with-max-score) |
 | [2257-count-unguarded-cells-in-the-grid](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2257-count-unguarded-cells-in-the-grid) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2435-paths-in-matrix-whose-sum-is-divisible-by-k](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2435-paths-in-matrix-whose-sum-is-divisible-by-k) |
 ## Polygons
 |  |
 | ------- |
