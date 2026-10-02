@@ -9,6 +9,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0231-power-of-two](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0342-power-of-four) |
 | [0486-predict-the-winner](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0486-predict-the-winner) |
+| [0633-sum-of-square-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0633-sum-of-square-numbers) |
 | [0836-rectangle-overlap](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0836-rectangle-overlap) |
 | [1922-count-good-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1922-count-good-numbers) |
 | [2396-strictly-palindromic-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2396-strictly-palindromic-number) |
@@ -224,6 +225,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 |  |
 | ------- |
 | [0611-valid-triangle-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0611-valid-triangle-number) |
+| [0633-sum-of-square-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0633-sum-of-square-numbers) |
 | [0925-long-pressed-name](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0925-long-pressed-name) |
 | [2396-strictly-palindromic-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2396-strictly-palindromic-number) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -257,6 +259,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0300-longest-increasing-subsequence) |
 | [0611-valid-triangle-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0611-valid-triangle-number) |
+| [0633-sum-of-square-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0633-sum-of-square-numbers) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [2560-house-robber-iv](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2560-house-robber-iv) |
 | [2576-find-the-maximum-number-of-marked-indices](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2576-find-the-maximum-number-of-marked-indices) |
