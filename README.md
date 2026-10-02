@@ -69,6 +69,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1798-maximum-number-of-consecutive-values-you-can-make](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1798-maximum-number-of-consecutive-values-you-can-make) |
 | [1920-build-array-from-permutation](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1920-build-array-from-permutation) |
+| [1962-remove-stones-to-minimize-the-total](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2121-intervals-between-identical-elements](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2121-intervals-between-identical-elements) |
 | [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2134-minimum-swaps-to-group-all-1s-together-ii) |
 | [2257-count-unguarded-cells-in-the-grid](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2257-count-unguarded-cells-in-the-grid) |
@@ -142,6 +143,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [1798-maximum-number-of-consecutive-values-you-can-make](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1798-maximum-number-of-consecutive-values-you-can-make) |
+| [1962-remove-stones-to-minimize-the-total](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1974-minimum-time-to-type-word-using-special-typewriter) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2560-house-robber-iv](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2560-house-robber-iv) |
@@ -373,4 +375,8 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0022-generate-parentheses) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1962-remove-stones-to-minimize-the-total](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1962-remove-stones-to-minimize-the-total) |
 <!---LeetCode Topics End-->
