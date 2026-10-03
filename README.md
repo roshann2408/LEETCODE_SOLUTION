@@ -223,6 +223,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1745-palindrome-partitioning-iv](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1745-palindrome-partitioning-iv) |
 | [1796-second-largest-digit-in-a-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1796-second-largest-digit-in-a-string) |
 | [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1974-minimum-time-to-type-word-using-special-typewriter) |
+| [2288-apply-discount-to-prices](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2288-apply-discount-to-prices) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2559-count-vowel-strings-in-ranges) |
