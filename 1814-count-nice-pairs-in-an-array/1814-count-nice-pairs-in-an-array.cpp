@@ -15,9 +15,9 @@ public:
 
         vector<int> v;
 
-        // Step 1: transform each number
         for (int i = 0; i < nums.size(); i++) {
             int x = nums[i];
+            
             int r = rev(x);
 
             v.push_back(x - r);
