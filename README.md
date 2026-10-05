@@ -220,6 +220,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0022-generate-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0022-generate-parentheses) |
 | [0072-edit-distance](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0072-edit-distance) |
 | [0678-valid-parenthesis-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0678-valid-parenthesis-string) |
+| [0856-score-of-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0856-score-of-parentheses) |
 | [0925-long-pressed-name](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0925-long-pressed-name) |
 | [0955-delete-columns-to-make-sorted-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0955-delete-columns-to-make-sorted-ii) |
 | [0960-delete-columns-to-make-sorted-iii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0960-delete-columns-to-make-sorted-iii) |
@@ -302,6 +303,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 |  |
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0678-valid-parenthesis-string) |
+| [0856-score-of-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0856-score-of-parentheses) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -362,6 +364,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | ------- |
 | [0022-generate-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0022-generate-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0678-valid-parenthesis-string) |
+| [0856-score-of-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0856-score-of-parentheses) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
