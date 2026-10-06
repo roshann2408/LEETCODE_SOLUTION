@@ -59,6 +59,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1031-maximum-sum-of-two-non-overlapping-subarrays](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1031-maximum-sum-of-two-non-overlapping-subarrays) |
 | [1053-previous-permutation-with-one-swap](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1053-previous-permutation-with-one-swap) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
+| [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1301-number-of-paths-with-max-score](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1301-number-of-paths-with-max-score) |
 | [1436-destination-city](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1436-destination-city) |
 | [1458-max-dot-product-of-two-subsequences](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1458-max-dot-product-of-two-subsequences) |
@@ -150,6 +151,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0955-delete-columns-to-make-sorted-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0955-delete-columns-to-make-sorted-ii) |
 | [1024-video-stitching](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1024-video-stitching) |
 | [1053-previous-permutation-with-one-swap](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1053-previous-permutation-with-one-swap) |
+| [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [1798-maximum-number-of-consecutive-values-you-can-make](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1798-maximum-number-of-consecutive-values-you-can-make) |
@@ -183,6 +185,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | ------- |
 | [0041-first-missing-positive](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0041-first-missing-positive) |
 | [0873-length-of-longest-fibonacci-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0873-length-of-longest-fibonacci-subsequence) |
+| [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1436-destination-city](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1436-destination-city) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [1540-can-convert-string-in-k-moves](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1540-can-convert-string-in-k-moves) |
