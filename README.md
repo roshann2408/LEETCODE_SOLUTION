@@ -228,6 +228,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | ------- |
 | [0022-generate-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0022-generate-parentheses) |
 | [0072-edit-distance](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0072-edit-distance) |
+| [0301-remove-invalid-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0301-remove-invalid-parentheses) |
 | [0394-decode-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0394-decode-string) |
 | [0678-valid-parenthesis-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0856-score-of-parentheses) |
@@ -326,6 +327,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 ## Breadth-First Search
 |  |
 | ------- |
+| [0301-remove-invalid-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0301-remove-invalid-parentheses) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [1654-minimum-jumps-to-reach-home](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1654-minimum-jumps-to-reach-home) |
 ## Sliding Window
@@ -409,6 +411,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0022-generate-parentheses) |
+| [0301-remove-invalid-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0301-remove-invalid-parentheses) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
