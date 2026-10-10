@@ -2,30 +2,32 @@ class Solution {
 public:
     int getMaxLen(vector<int>& nums) {
         int n = nums.size();
-
-        vector<int> pos(n, 0);
-        vector<int> neg(n, 0);
+        vector<vector<int>> dp(n + 1, vector<int>(2, 0));
 
         int ans = 0;
 
-        for (int i = 0; i < n; i++) {
+        for (int i = 1; i <= n; i++) {
+            int x = nums[i - 1];
 
-            int prevPos = (i > 0) ? pos[i - 1] : 0;
-            int prevNeg = (i > 0) ? neg[i - 1] : 0;
+            if (x > 0) {
+                dp[i][0] = dp[i - 1][0] + 1;
 
-            if (nums[i] > 0) {
-                pos[i] = prevPos + 1;
-                neg[i] = (prevNeg > 0) ? prevNeg + 1 : 0;
+                if (dp[i - 1][1] > 0) {
+                    dp[i][1] = dp[i - 1][1] + 1;
+                }
             }
-            else if (nums[i] < 0) {
-                pos[i] = (prevNeg > 0) ? prevNeg + 1 : 0;
-                neg[i] = prevPos + 1;
+            else if (x < 0) {
+                if (dp[i - 1][1] > 0) {
+                    dp[i][0] = dp[i - 1][1] + 1;
+                }
+
+                dp[i][1] = dp[i - 1][0] + 1;
             }
             else {
-                pos[i] = 0;
-                neg[i] = 0;
+                dp[i][0] = 0;
+                dp[i][1] = 0;
             }
-            ans = max(ans, pos[i]);
+            ans = max(ans, dp[i][0]);
         }
         return ans;
     }
