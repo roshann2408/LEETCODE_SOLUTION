@@ -26,6 +26,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0231-power-of-two](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0342-power-of-four) |
 | [0898-bitwise-ors-of-subarrays](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0898-bitwise-ors-of-subarrays) |
+| [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3566-partition-array-into-two-equal-product-subsets](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3566-partition-array-into-two-equal-product-subsets) |
 ## Recursion
 |  |
@@ -94,6 +95,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2576-find-the-maximum-number-of-marked-indices](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2576-find-the-maximum-number-of-marked-indices) |
 | [2670-find-the-distinct-difference-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2670-find-the-distinct-difference-array) |
 | [2789-largest-element-in-an-array-after-merge-operations](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2789-largest-element-in-an-array-after-merge-operations) |
+| [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2943-maximize-area-of-square-hole-in-grid](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2943-maximize-area-of-square-hole-in-grid) |
 | [3024-type-of-triangle](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3024-type-of-triangle) |
 | [3176-find-the-maximum-length-of-a-good-subsequence-i](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3176-find-the-maximum-length-of-a-good-subsequence-i) |
@@ -174,6 +176,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2560-house-robber-iv](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2560-house-robber-iv) |
 | [2576-find-the-maximum-number-of-marked-indices](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2576-find-the-maximum-number-of-marked-indices) |
 | [2789-largest-element-in-an-array-after-merge-operations](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2789-largest-element-in-an-array-after-merge-operations) |
+| [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3106-lexicographically-smallest-string-after-operations-with-constraint](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3106-lexicographically-smallest-string-after-operations-with-constraint) |
 | [3397-maximum-number-of-distinct-elements-after-operations](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3397-maximum-number-of-distinct-elements-after-operations) |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3487-maximum-unique-subarray-sum-after-deletion) |
@@ -209,6 +212,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1817-finding-the-users-active-minutes](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1817-finding-the-users-active-minutes) |
 | [2121-intervals-between-identical-elements](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2121-intervals-between-identical-elements) |
 | [2670-find-the-distinct-difference-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2670-find-the-distinct-difference-array) |
+| [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3176-find-the-maximum-length-of-a-good-subsequence-i](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3176-find-the-maximum-length-of-a-good-subsequence-i) |
 | [3351-sum-of-good-subsequences](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3351-sum-of-good-subsequences) |
 | [3483-unique-3-digit-even-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3483-unique-3-digit-even-numbers) |
