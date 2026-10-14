@@ -19,6 +19,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3560-find-minimum-log-transportation-cost](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3560-find-minimum-log-transportation-cost) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
+| [3723-maximize-sum-of-squares-of-digits](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Bit Manipulation
 |  |
@@ -183,6 +184,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [3106-lexicographically-smallest-string-after-operations-with-constraint](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3106-lexicographically-smallest-string-after-operations-with-constraint) |
 | [3397-maximum-number-of-distinct-elements-after-operations](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3397-maximum-number-of-distinct-elements-after-operations) |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3487-maximum-unique-subarray-sum-after-deletion) |
+| [3723-maximize-sum-of-squares-of-digits](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Enumeration
