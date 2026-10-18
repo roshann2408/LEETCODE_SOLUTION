@@ -284,6 +284,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2575-find-the-divisibility-array-of-a-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2575-find-the-divisibility-array-of-a-string) |
+| [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3106-lexicographically-smallest-string-after-operations-with-constraint](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3106-lexicographically-smallest-string-after-operations-with-constraint) |
 | [3271-hash-divided-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3271-hash-divided-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3498-reverse-degree-of-a-string) |
@@ -377,6 +378,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | ------- |
 | [1031-maximum-sum-of-two-non-overlapping-subarrays](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1031-maximum-sum-of-two-non-overlapping-subarrays) |
 | [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2134-minimum-swaps-to-group-all-1s-together-ii) |
+| [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 ## Meet in the Middle
 |  |
 | ------- |
