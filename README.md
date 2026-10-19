@@ -268,6 +268,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 ## String
 |  |
 | ------- |
+| [0008-string-to-integer-atoi](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0008-string-to-integer-atoi) |
 | [0022-generate-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0022-generate-parentheses) |
 | [0072-edit-distance](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0072-edit-distance) |
 | [0301-remove-invalid-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0301-remove-invalid-parentheses) |
