@@ -88,6 +88,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1818-minimum-absolute-sum-difference](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1818-minimum-absolute-sum-difference) |
 | [1920-build-array-from-permutation](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1920-build-array-from-permutation) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1962-remove-stones-to-minimize-the-total) |
+| [2089-find-target-indices-after-sorting-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2121-intervals-between-identical-elements](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2121-intervals-between-identical-elements) |
 | [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2134-minimum-swaps-to-group-all-1s-together-ii) |
 | [2257-count-unguarded-cells-in-the-grid](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2257-count-unguarded-cells-in-the-grid) |
@@ -248,6 +249,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1691-maximum-height-by-stacking-cuboids](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1691-maximum-height-by-stacking-cuboids) |
 | [1798-maximum-number-of-consecutive-values-you-can-make](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1798-maximum-number-of-consecutive-values-you-can-make) |
 | [1818-minimum-absolute-sum-difference](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1818-minimum-absolute-sum-difference) |
+| [2089-find-target-indices-after-sorting-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2576-find-the-maximum-number-of-marked-indices](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2576-find-the-maximum-number-of-marked-indices) |
 | [2943-maximize-area-of-square-hole-in-grid](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2943-maximize-area-of-square-hole-in-grid) |
@@ -345,6 +347,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0826-most-profit-assigning-work](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0826-most-profit-assigning-work) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [1818-minimum-absolute-sum-difference](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1818-minimum-absolute-sum-difference) |
+| [2089-find-target-indices-after-sorting-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2560-house-robber-iv](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2560-house-robber-iv) |
 | [2576-find-the-maximum-number-of-marked-indices](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2576-find-the-maximum-number-of-marked-indices) |
