@@ -17,6 +17,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2523-closest-prime-numbers-in-range](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2523-closest-prime-numbers-in-range) |
 | [2575-find-the-divisibility-array-of-a-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2575-find-the-divisibility-array-of-a-string) |
 | [2614-prime-in-diagonal](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2614-prime-in-diagonal) |
+| [2750-ways-to-split-array-into-good-subarrays](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2750-ways-to-split-array-into-good-subarrays) |
 | [3024-type-of-triangle](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3024-type-of-triangle) |
 | [3115-maximum-prime-difference](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3115-maximum-prime-difference) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -104,6 +105,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2576-find-the-maximum-number-of-marked-indices](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2576-find-the-maximum-number-of-marked-indices) |
 | [2614-prime-in-diagonal](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2614-prime-in-diagonal) |
 | [2670-find-the-distinct-difference-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2670-find-the-distinct-difference-array) |
+| [2750-ways-to-split-array-into-good-subarrays](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2750-ways-to-split-array-into-good-subarrays) |
 | [2789-largest-element-in-an-array-after-merge-operations](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2789-largest-element-in-an-array-after-merge-operations) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -159,6 +161,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2435-paths-in-matrix-whose-sum-is-divisible-by-k](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2435-paths-in-matrix-whose-sum-is-divisible-by-k) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2560-house-robber-iv](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2560-house-robber-iv) |
+| [2750-ways-to-split-array-into-good-subarrays](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2750-ways-to-split-array-into-good-subarrays) |
 | [3176-find-the-maximum-length-of-a-good-subsequence-i](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3176-find-the-maximum-length-of-a-good-subsequence-i) |
 | [3351-sum-of-good-subsequences](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3351-sum-of-good-subsequences) |
 ## Longest Common Subsequence
