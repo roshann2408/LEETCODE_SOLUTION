@@ -91,6 +91,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1962-remove-stones-to-minimize-the-total](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2121-intervals-between-identical-elements](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2121-intervals-between-identical-elements) |
+| [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2134-minimum-swaps-to-group-all-1s-together-ii) |
 | [2257-count-unguarded-cells-in-the-grid](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2257-count-unguarded-cells-in-the-grid) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
@@ -233,6 +234,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1814-count-nice-pairs-in-an-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1814-count-nice-pairs-in-an-array) |
 | [1817-finding-the-users-active-minutes](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1817-finding-the-users-active-minutes) |
 | [2121-intervals-between-identical-elements](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2121-intervals-between-identical-elements) |
+| [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2661-first-completely-painted-row-or-column](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2661-first-completely-painted-row-or-column) |
 | [2670-find-the-distinct-difference-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2670-find-the-distinct-difference-array) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -325,6 +327,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0221-maximal-square](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0221-maximal-square) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [1301-number-of-paths-with-max-score](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1301-number-of-paths-with-max-score) |
+| [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2257-count-unguarded-cells-in-the-grid](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2257-count-unguarded-cells-in-the-grid) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2435-paths-in-matrix-whose-sum-is-divisible-by-k](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2435-paths-in-matrix-whose-sum-is-divisible-by-k) |
