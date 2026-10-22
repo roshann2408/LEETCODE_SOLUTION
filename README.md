@@ -8,6 +8,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | ------- |
 | [0231-power-of-two](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0342-power-of-four) |
+| [0396-rotate-function](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0396-rotate-function) |
 | [0486-predict-the-winner](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0486-predict-the-winner) |
 | [0633-sum-of-square-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0633-sum-of-square-numbers) |
 | [0836-rectangle-overlap](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0836-rectangle-overlap) |
@@ -52,6 +53,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0221-maximal-square](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0221-maximal-square) |
 | [0300-longest-increasing-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0300-longest-increasing-subsequence) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [0396-rotate-function](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0396-rotate-function) |
 | [0446-arithmetic-slices-ii-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0446-arithmetic-slices-ii-subsequence) |
 | [0486-predict-the-winner](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0486-predict-the-winner) |
 | [0611-valid-triangle-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0611-valid-triangle-number) |
@@ -136,6 +138,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0221-maximal-square](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0221-maximal-square) |
 | [0300-longest-increasing-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0300-longest-increasing-subsequence) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [0396-rotate-function](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0396-rotate-function) |
 | [0446-arithmetic-slices-ii-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0446-arithmetic-slices-ii-subsequence) |
 | [0486-predict-the-winner](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0486-predict-the-winner) |
 | [0576-out-of-boundary-paths](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0576-out-of-boundary-paths) |
