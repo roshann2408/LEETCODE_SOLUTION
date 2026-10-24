@@ -57,6 +57,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0446-arithmetic-slices-ii-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0446-arithmetic-slices-ii-subsequence) |
 | [0486-predict-the-winner](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0486-predict-the-winner) |
 | [0611-valid-triangle-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0611-valid-triangle-number) |
+| [0621-task-scheduler](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0621-task-scheduler) |
 | [0624-maximum-distance-in-arrays](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0624-maximum-distance-in-arrays) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0826-most-profit-assigning-work](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0826-most-profit-assigning-work) |
@@ -180,6 +181,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 |  |
 | ------- |
 | [0611-valid-triangle-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0611-valid-triangle-number) |
+| [0621-task-scheduler](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0621-task-scheduler) |
 | [0624-maximum-distance-in-arrays](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0624-maximum-distance-in-arrays) |
 | [0678-valid-parenthesis-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0678-valid-parenthesis-string) |
 | [0826-most-profit-assigning-work](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0826-most-profit-assigning-work) |
@@ -229,6 +231,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 |  |
 | ------- |
 | [0041-first-missing-positive](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0041-first-missing-positive) |
+| [0621-task-scheduler](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0621-task-scheduler) |
 | [0873-length-of-longest-fibonacci-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0873-length-of-longest-fibonacci-subsequence) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1338-reduce-array-size-to-the-half](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1338-reduce-array-size-to-the-half) |
@@ -256,6 +259,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 |  |
 | ------- |
 | [0611-valid-triangle-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0611-valid-triangle-number) |
+| [0621-task-scheduler](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0621-task-scheduler) |
 | [0826-most-profit-assigning-work](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0826-most-profit-assigning-work) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [1338-reduce-array-size-to-the-half](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1338-reduce-array-size-to-the-half) |
@@ -276,6 +280,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 ## Counting
 |  |
 | ------- |
+| [0621-task-scheduler](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0621-task-scheduler) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1684-count-the-number-of-consistent-strings) |
@@ -495,6 +500,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0621-task-scheduler](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0621-task-scheduler) |
 | [1338-reduce-array-size-to-the-half](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1338-reduce-array-size-to-the-half) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2333-minimum-sum-of-squared-difference) |
