@@ -62,6 +62,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0624-maximum-distance-in-arrays](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0624-maximum-distance-in-arrays) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0826-most-profit-assigning-work](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0826-most-profit-assigning-work) |
+| [0849-maximize-distance-to-closest-person](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0849-maximize-distance-to-closest-person) |
 | [0873-length-of-longest-fibonacci-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0873-length-of-longest-fibonacci-subsequence) |
 | [0898-bitwise-ors-of-subarrays](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0898-bitwise-ors-of-subarrays) |
 | [0918-maximum-sum-circular-subarray](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0918-maximum-sum-circular-subarray) |
