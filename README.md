@@ -136,6 +136,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
 | [3788-maximum-score-of-a-split](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3788-maximum-score-of-a-split) |
+| [3880-minimum-absolute-difference-between-two-values](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3880-minimum-absolute-difference-between-two-values) |
 | [4032-longest-subarray-with-at-most-k-distinct-prime-factors](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/4032-longest-subarray-with-at-most-k-distinct-prime-factors) |
 ## Dynamic Programming
 |  |
@@ -223,6 +224,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | ------- |
 | [3483-unique-3-digit-even-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3483-unique-3-digit-even-numbers) |
 | [3566-partition-array-into-two-equal-product-subsets](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3566-partition-array-into-two-equal-product-subsets) |
+| [3880-minimum-absolute-difference-between-two-values](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3880-minimum-absolute-difference-between-two-values) |
 ## Simulation
 |  |
 | ------- |
