@@ -125,6 +125,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [3024-type-of-triangle](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3024-type-of-triangle) |
 | [3115-maximum-prime-difference](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3115-maximum-prime-difference) |
 | [3176-find-the-maximum-length-of-a-good-subsequence-i](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3176-find-the-maximum-length-of-a-good-subsequence-i) |
+| [3186-maximum-total-damage-with-spell-casting](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3186-maximum-total-damage-with-spell-casting) |
 | [3351-sum-of-good-subsequences](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3351-sum-of-good-subsequences) |
 | [3397-maximum-number-of-distinct-elements-after-operations](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3397-maximum-number-of-distinct-elements-after-operations) |
 | [3483-unique-3-digit-even-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3483-unique-3-digit-even-numbers) |
@@ -179,6 +180,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2560-house-robber-iv](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2560-house-robber-iv) |
 | [2750-ways-to-split-array-into-good-subarrays](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2750-ways-to-split-array-into-good-subarrays) |
 | [3176-find-the-maximum-length-of-a-good-subsequence-i](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3176-find-the-maximum-length-of-a-good-subsequence-i) |
+| [3186-maximum-total-damage-with-spell-casting](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3186-maximum-total-damage-with-spell-casting) |
 | [3351-sum-of-good-subsequences](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3351-sum-of-good-subsequences) |
 ## Longest Common Subsequence
 |  |
@@ -265,6 +267,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3176-find-the-maximum-length-of-a-good-subsequence-i](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3176-find-the-maximum-length-of-a-good-subsequence-i) |
+| [3186-maximum-total-damage-with-spell-casting](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3186-maximum-total-damage-with-spell-casting) |
 | [3351-sum-of-good-subsequences](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3351-sum-of-good-subsequences) |
 | [3483-unique-3-digit-even-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3483-unique-3-digit-even-numbers) |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3487-maximum-unique-subarray-sum-after-deletion) |
@@ -290,6 +293,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2576-find-the-maximum-number-of-marked-indices](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2576-find-the-maximum-number-of-marked-indices) |
 | [2943-maximize-area-of-square-hole-in-grid](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2943-maximize-area-of-square-hole-in-grid) |
 | [3024-type-of-triangle](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3024-type-of-triangle) |
+| [3186-maximum-total-damage-with-spell-casting](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3186-maximum-total-damage-with-spell-casting) |
 | [3397-maximum-number-of-distinct-elements-after-operations](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3397-maximum-number-of-distinct-elements-after-operations) |
 | [3531-count-covered-buildings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3531-count-covered-buildings) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -303,6 +307,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1814-count-nice-pairs-in-an-array) |
+| [3186-maximum-total-damage-with-spell-casting](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3186-maximum-total-damage-with-spell-casting) |
 ## String
 |  |
 | ------- |
@@ -354,6 +359,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2396-strictly-palindromic-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2396-strictly-palindromic-number) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2576-find-the-maximum-number-of-marked-indices](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2576-find-the-maximum-number-of-marked-indices) |
+| [3186-maximum-total-damage-with-spell-casting](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3186-maximum-total-damage-with-spell-casting) |
 ## Matrix
 |  |
 | ------- |
@@ -398,6 +404,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2333-minimum-sum-of-squared-difference](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2560-house-robber-iv](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2560-house-robber-iv) |
 | [2576-find-the-maximum-number-of-marked-indices](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2576-find-the-maximum-number-of-marked-indices) |
+| [3186-maximum-total-damage-with-spell-casting](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3186-maximum-total-damage-with-spell-casting) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
