@@ -203,6 +203,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1053-previous-permutation-with-one-swap](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1053-previous-permutation-with-one-swap) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1338-reduce-array-size-to-the-half](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1338-reduce-array-size-to-the-half) |
+| [1433-check-if-a-string-can-break-another-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1433-check-if-a-string-can-break-another-string) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [1567-maximum-length-of-subarray-with-positive-product](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1567-maximum-length-of-subarray-with-positive-product) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
@@ -283,6 +284,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0826-most-profit-assigning-work](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0826-most-profit-assigning-work) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [1338-reduce-array-size-to-the-half](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1338-reduce-array-size-to-the-half) |
+| [1433-check-if-a-string-can-break-another-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1433-check-if-a-string-can-break-another-string) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [1626-best-team-with-no-conflicts](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1626-best-team-with-no-conflicts) |
 | [1691-maximum-height-by-stacking-cuboids](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1691-maximum-height-by-stacking-cuboids) |
@@ -327,6 +329,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1278-palindrome-partitioning-iii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1278-palindrome-partitioning-iii) |
+| [1433-check-if-a-string-can-break-another-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1433-check-if-a-string-can-break-another-string) |
 | [1436-destination-city](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1436-destination-city) |
 | [1540-can-convert-string-in-k-moves](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1540-can-convert-string-in-k-moves) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
