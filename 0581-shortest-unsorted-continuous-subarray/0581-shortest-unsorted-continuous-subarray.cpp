@@ -13,6 +13,6 @@ public:
         while (j > i && nums[j] == nums2[j]) {
             j--;
         }
-        return j + 1 - i;
+        return j-i+1;
     }
 };
