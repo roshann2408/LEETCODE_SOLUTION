@@ -182,6 +182,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [3176-find-the-maximum-length-of-a-good-subsequence-i](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3176-find-the-maximum-length-of-a-good-subsequence-i) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3186-maximum-total-damage-with-spell-casting) |
 | [3351-sum-of-good-subsequences](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3351-sum-of-good-subsequences) |
+| [3557-find-maximum-number-of-non-intersecting-substrings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3557-find-maximum-number-of-non-intersecting-substrings) |
 ## Longest Common Subsequence
 |  |
 | ------- |
@@ -220,6 +221,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [3106-lexicographically-smallest-string-after-operations-with-constraint](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3106-lexicographically-smallest-string-after-operations-with-constraint) |
 | [3397-maximum-number-of-distinct-elements-after-operations](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3397-maximum-number-of-distinct-elements-after-operations) |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3487-maximum-unique-subarray-sum-after-deletion) |
+| [3557-find-maximum-number-of-non-intersecting-substrings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3557-find-maximum-number-of-non-intersecting-substrings) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -273,6 +275,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [3483-unique-3-digit-even-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3483-unique-3-digit-even-numbers) |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3487-maximum-unique-subarray-sum-after-deletion) |
 | [3531-count-covered-buildings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3531-count-covered-buildings) |
+| [3557-find-maximum-number-of-non-intersecting-substrings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3557-find-maximum-number-of-non-intersecting-substrings) |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
 | [4032-longest-subarray-with-at-most-k-distinct-prime-factors](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/4032-longest-subarray-with-at-most-k-distinct-prime-factors) |
@@ -348,6 +351,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [3106-lexicographically-smallest-string-after-operations-with-constraint](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3106-lexicographically-smallest-string-after-operations-with-constraint) |
 | [3271-hash-divided-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3271-hash-divided-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3498-reverse-degree-of-a-string) |
+| [3557-find-maximum-number-of-non-intersecting-substrings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3557-find-maximum-number-of-non-intersecting-substrings) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3863-minimum-operations-to-sort-a-string) |
 ## Two Pointers
