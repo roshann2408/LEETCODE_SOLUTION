@@ -57,6 +57,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0396-rotate-function](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0396-rotate-function) |
 | [0446-arithmetic-slices-ii-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0446-arithmetic-slices-ii-subsequence) |
 | [0486-predict-the-winner](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0486-predict-the-winner) |
+| [0581-shortest-unsorted-continuous-subarray](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0611-valid-triangle-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0611-valid-triangle-number) |
 | [0621-task-scheduler](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0621-task-scheduler) |
 | [0624-maximum-distance-in-arrays](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0624-maximum-distance-in-arrays) |
@@ -191,6 +192,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 ## Greedy
 |  |
 | ------- |
+| [0581-shortest-unsorted-continuous-subarray](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0611-valid-triangle-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0611-valid-triangle-number) |
 | [0621-task-scheduler](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0621-task-scheduler) |
 | [0624-maximum-distance-in-arrays](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0624-maximum-distance-in-arrays) |
@@ -282,6 +284,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 ## Sorting
 |  |
 | ------- |
+| [0581-shortest-unsorted-continuous-subarray](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0611-valid-triangle-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0611-valid-triangle-number) |
 | [0621-task-scheduler](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0621-task-scheduler) |
 | [0826-most-profit-assigning-work](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0826-most-profit-assigning-work) |
@@ -357,6 +360,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 ## Two Pointers
 |  |
 | ------- |
+| [0581-shortest-unsorted-continuous-subarray](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0611-valid-triangle-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0611-valid-triangle-number) |
 | [0633-sum-of-square-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0633-sum-of-square-numbers) |
 | [0763-partition-labels](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0763-partition-labels) |
@@ -432,6 +436,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 |  |
 | ------- |
 | [0394-decode-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0394-decode-string) |
+| [0581-shortest-unsorted-continuous-subarray](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0678-valid-parenthesis-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -551,6 +556,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 ## Monotonic Stack
 |  |
 | ------- |
+| [0581-shortest-unsorted-continuous-subarray](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [2289-steps-to-make-array-non-decreasing](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2289-steps-to-make-array-non-decreasing) |
 ## Number Theory
 |  |
