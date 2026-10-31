@@ -281,6 +281,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [3557-find-maximum-number-of-non-intersecting-substrings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3557-find-maximum-number-of-non-intersecting-substrings) |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
+| [3941-password-strength](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3941-password-strength) |
 | [4032-longest-subarray-with-at-most-k-distinct-prime-factors](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/4032-longest-subarray-with-at-most-k-distinct-prime-factors) |
 ## Sorting
 |  |
@@ -358,6 +359,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [3557-find-maximum-number-of-non-intersecting-substrings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3557-find-maximum-number-of-non-intersecting-substrings) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3941-password-strength](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3941-password-strength) |
 ## Two Pointers
 |  |
 | ------- |
