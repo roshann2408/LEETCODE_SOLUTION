@@ -13,9 +13,10 @@ public:
         while(i + 1 < n && arr[i] <= arr[i+1]) {
             i++;
         }
-        
+        if(i==n-1) return 0;
         int ans = min(n - i - 1, j);
-                int p = 0;
+
+        int p = 0;
         int q = j;
 
         while (p <= i && q < n) {
