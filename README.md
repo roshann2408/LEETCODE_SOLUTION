@@ -85,6 +85,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [1567-maximum-length-of-subarray-with-positive-product](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1567-maximum-length-of-subarray-with-positive-product) |
 | [1572-matrix-diagonal-sum](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1572-matrix-diagonal-sum) |
+| [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [1626-best-team-with-no-conflicts](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1626-best-team-with-no-conflicts) |
 | [1646-get-maximum-in-generated-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1646-get-maximum-in-generated-array) |
 | [1654-minimum-jumps-to-reach-home](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1654-minimum-jumps-to-reach-home) |
@@ -369,6 +370,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0763-partition-labels](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0763-partition-labels) |
 | [0826-most-profit-assigning-work](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0826-most-profit-assigning-work) |
 | [0925-long-pressed-name](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0925-long-pressed-name) |
+| [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2396-strictly-palindromic-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2396-strictly-palindromic-number) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -412,6 +414,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0611-valid-triangle-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0611-valid-triangle-number) |
 | [0633-sum-of-square-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0633-sum-of-square-numbers) |
 | [0826-most-profit-assigning-work](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0826-most-profit-assigning-work) |
+| [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [1818-minimum-absolute-sum-difference](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1818-minimum-absolute-sum-difference) |
 | [1954-minimum-garden-perimeter-to-collect-enough-apples](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1954-minimum-garden-perimeter-to-collect-enough-apples) |
@@ -447,6 +450,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
+| [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2289-steps-to-make-array-non-decreasing](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2289-steps-to-make-array-non-decreasing) |
@@ -561,6 +565,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 |  |
 | ------- |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0581-shortest-unsorted-continuous-subarray) |
+| [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [2289-steps-to-make-array-non-decreasing](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2289-steps-to-make-array-non-decreasing) |
 ## Number Theory
 |  |
