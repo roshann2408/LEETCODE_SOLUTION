@@ -16,6 +16,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1922-count-good-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1922-count-good-numbers) |
 | [1954-minimum-garden-perimeter-to-collect-enough-apples](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1954-minimum-garden-perimeter-to-collect-enough-apples) |
 | [2396-strictly-palindromic-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2396-strictly-palindromic-number) |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2523-closest-prime-numbers-in-range](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2523-closest-prime-numbers-in-range) |
 | [2575-find-the-divisibility-array-of-a-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2575-find-the-divisibility-array-of-a-string) |
 | [2614-prime-in-diagonal](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2614-prime-in-diagonal) |
