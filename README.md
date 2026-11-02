@@ -224,6 +224,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1962-remove-stones-to-minimize-the-total](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1974-minimum-time-to-type-word-using-special-typewriter) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2560-house-robber-iv](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2560-house-robber-iv) |
@@ -240,6 +241,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 ## Enumeration
 |  |
 | ------- |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2970-count-the-number-of-incremovable-subarrays-i](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2970-count-the-number-of-incremovable-subarrays-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3483-unique-3-digit-even-numbers) |
 | [3566-partition-array-into-two-equal-product-subsets](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3566-partition-array-into-two-equal-product-subsets) |
@@ -359,6 +361,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1974-minimum-time-to-type-word-using-special-typewriter) |
 | [2120-execution-of-all-suffix-instructions-staying-in-a-grid](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2120-execution-of-all-suffix-instructions-staying-in-a-grid) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2288-apply-discount-to-prices](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2288-apply-discount-to-prices) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
