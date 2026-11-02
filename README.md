@@ -200,6 +200,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 |  |
 | ------- |
 | [0134-gas-station](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0134-gas-station) |
+| [0402-remove-k-digits](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0402-remove-k-digits) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0611-valid-triangle-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0611-valid-triangle-number) |
 | [0621-task-scheduler](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0621-task-scheduler) |
@@ -336,6 +337,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0072-edit-distance](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0072-edit-distance) |
 | [0301-remove-invalid-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0301-remove-invalid-parentheses) |
 | [0394-decode-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0402-remove-k-digits) |
 | [0678-valid-parenthesis-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0678-valid-parenthesis-string) |
 | [0763-partition-labels](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0763-partition-labels) |
 | [0856-score-of-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0856-score-of-parentheses) |
@@ -455,6 +457,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 |  |
 | ------- |
 | [0394-decode-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0402-remove-k-digits) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0678-valid-parenthesis-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0856-score-of-parentheses) |
@@ -577,6 +580,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 ## Monotonic Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0402-remove-k-digits) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [1673-find-the-most-competitive-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1673-find-the-most-competitive-subsequence) |
