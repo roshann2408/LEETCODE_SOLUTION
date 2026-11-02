@@ -93,6 +93,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1654-minimum-jumps-to-reach-home](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1654-minimum-jumps-to-reach-home) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [1672-richest-customer-wealth](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1672-richest-customer-wealth) |
+| [1673-find-the-most-competitive-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1673-find-the-most-competitive-subsequence) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1691-maximum-height-by-stacking-cuboids](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1691-maximum-height-by-stacking-cuboids) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1752-check-if-array-is-sorted-and-rotated) |
@@ -217,6 +218,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [1567-maximum-length-of-subarray-with-positive-product](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1567-maximum-length-of-subarray-with-positive-product) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
+| [1673-find-the-most-competitive-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1673-find-the-most-competitive-subsequence) |
 | [1798-maximum-number-of-consecutive-values-you-can-make](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1798-maximum-number-of-consecutive-values-you-can-make) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
@@ -462,6 +464,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1673-find-the-most-competitive-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1673-find-the-most-competitive-subsequence) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2289-steps-to-make-array-non-decreasing](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2289-steps-to-make-array-non-decreasing) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -576,6 +579,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | ------- |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
+| [1673-find-the-most-competitive-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1673-find-the-most-competitive-subsequence) |
 | [2289-steps-to-make-array-non-decreasing](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2289-steps-to-make-array-non-decreasing) |
 ## Number Theory
 |  |
