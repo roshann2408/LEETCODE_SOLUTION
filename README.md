@@ -30,6 +30,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [4032-longest-subarray-with-at-most-k-distinct-prime-factors](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/4032-longest-subarray-with-at-most-k-distinct-prime-factors) |
 ## Bit Manipulation
 |  |
@@ -147,6 +148,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [3566-partition-array-into-two-equal-product-subsets](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3566-partition-array-into-two-equal-product-subsets) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
 | [3788-maximum-score-of-a-split](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3788-maximum-score-of-a-split) |
