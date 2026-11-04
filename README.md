@@ -127,6 +127,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 | [2420-find-all-good-indices](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2420-find-all-good-indices) |
 | [2435-paths-in-matrix-whose-sum-is-divisible-by-k](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2435-paths-in-matrix-whose-sum-is-divisible-by-k) |
+| [2451-odd-string-difference](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2451-odd-string-difference) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2560-house-robber-iv](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2560-house-robber-iv) |
 | [2575-find-the-divisibility-array-of-a-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2575-find-the-divisibility-array-of-a-string) |
@@ -296,6 +297,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2121-intervals-between-identical-elements](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2121-intervals-between-identical-elements) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2365-task-scheduler-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2365-task-scheduler-ii) |
+| [2451-odd-string-difference](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2451-odd-string-difference) |
 | [2661-first-completely-painted-row-or-column](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2661-first-completely-painted-row-or-column) |
 | [2670-find-the-distinct-difference-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2670-find-the-distinct-difference-array) |
 | [2845-count-of-interesting-subarrays](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2845-count-of-interesting-subarrays) |
@@ -382,6 +384,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2288-apply-discount-to-prices](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2288-apply-discount-to-prices) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
+| [2451-odd-string-difference](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2451-odd-string-difference) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2575-find-the-divisibility-array-of-a-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2575-find-the-divisibility-array-of-a-string) |
