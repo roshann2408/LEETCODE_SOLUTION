@@ -19,6 +19,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1814-count-nice-pairs-in-an-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1814-count-nice-pairs-in-an-array) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1922-count-good-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1922-count-good-numbers) |
+| [1952-three-divisors](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1952-three-divisors) |
 | [1954-minimum-garden-perimeter-to-collect-enough-apples](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1954-minimum-garden-perimeter-to-collect-enough-apples) |
 | [2396-strictly-palindromic-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2396-strictly-palindromic-number) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2520-count-the-digits-that-divide-a-number) |
@@ -253,6 +254,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 ## Enumeration
 |  |
 | ------- |
+| [1952-three-divisors](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1952-three-divisors) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2970-count-the-number-of-incremovable-subarrays-i](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2970-count-the-number-of-incremovable-subarrays-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3483-unique-3-digit-even-numbers) |
@@ -608,6 +610,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1201-ugly-number-iii) |
+| [1952-three-divisors](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1952-three-divisors) |
 | [2523-closest-prime-numbers-in-range](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2523-closest-prime-numbers-in-range) |
 | [2614-prime-in-diagonal](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2614-prime-in-diagonal) |
 | [3115-maximum-prime-difference](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3115-maximum-prime-difference) |
@@ -620,6 +623,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 ## Sieve Theory
 |  |
 | ------- |
+| [1952-three-divisors](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1952-three-divisors) |
 | [2523-closest-prime-numbers-in-range](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2523-closest-prime-numbers-in-range) |
 ## Prime Number Sieve
 |  |
@@ -645,4 +649,8 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1201-ugly-number-iii) |
+## Prime Factorization
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1952-three-divisors) |
 <!---LeetCode Topics End-->
