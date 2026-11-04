@@ -16,6 +16,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0633-sum-of-square-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0633-sum-of-square-numbers) |
 | [0836-rectangle-overlap](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0836-rectangle-overlap) |
 | [1201-ugly-number-iii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1201-ugly-number-iii) |
+| [1447-simplified-fractions](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1447-simplified-fractions) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1814-count-nice-pairs-in-an-array) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1922-count-good-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1922-count-good-numbers) |
@@ -369,6 +370,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1278-palindrome-partitioning-iii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1278-palindrome-partitioning-iii) |
 | [1433-check-if-a-string-can-break-another-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1433-check-if-a-string-can-break-another-string) |
 | [1436-destination-city](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1436-destination-city) |
+| [1447-simplified-fractions](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1447-simplified-fractions) |
 | [1540-can-convert-string-in-k-moves](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1540-can-convert-string-in-k-moves) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1684-count-the-number-of-consistent-strings) |
@@ -610,6 +612,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1201-ugly-number-iii) |
+| [1447-simplified-fractions](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1447-simplified-fractions) |
 | [1952-three-divisors](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1952-three-divisors) |
 | [2523-closest-prime-numbers-in-range](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2523-closest-prime-numbers-in-range) |
 | [2614-prime-in-diagonal](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2614-prime-in-diagonal) |
@@ -641,10 +644,12 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1201-ugly-number-iii) |
+| [1447-simplified-fractions](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1447-simplified-fractions) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1201-ugly-number-iii) |
+| [1447-simplified-fractions](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1447-simplified-fractions) |
 ## Inclusion-Exclusion Principle
 |  |
 | ------- |
