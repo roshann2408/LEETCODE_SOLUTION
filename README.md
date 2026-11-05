@@ -123,6 +123,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2134-minimum-swaps-to-group-all-1s-together-ii) |
 | [2257-count-unguarded-cells-in-the-grid](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2257-count-unguarded-cells-in-the-grid) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2274-maximum-consecutive-floors-without-special-floors](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2274-maximum-consecutive-floors-without-special-floors) |
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2275-largest-combination-with-bitwise-and-greater-than-zero) |
 | [2289-steps-to-make-array-non-decreasing](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2289-steps-to-make-array-non-decreasing) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -336,6 +337,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1798-maximum-number-of-consecutive-values-you-can-make](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1798-maximum-number-of-consecutive-values-you-can-make) |
 | [1818-minimum-absolute-sum-difference](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1818-minimum-absolute-sum-difference) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2274-maximum-consecutive-floors-without-special-floors](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2274-maximum-consecutive-floors-without-special-floors) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2576-find-the-maximum-number-of-marked-indices](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2576-find-the-maximum-number-of-marked-indices) |
 | [2943-maximize-area-of-square-hole-in-grid](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2943-maximize-area-of-square-hole-in-grid) |
