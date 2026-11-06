@@ -90,6 +90,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1024-video-stitching](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1024-video-stitching) |
 | [1031-maximum-sum-of-two-non-overlapping-subarrays](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1031-maximum-sum-of-two-non-overlapping-subarrays) |
 | [1035-uncrossed-lines](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1035-uncrossed-lines) |
+| [1048-longest-string-chain](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1048-longest-string-chain) |
 | [1053-previous-permutation-with-one-swap](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1053-previous-permutation-with-one-swap) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
@@ -190,6 +191,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1024-video-stitching](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1024-video-stitching) |
 | [1031-maximum-sum-of-two-non-overlapping-subarrays](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1031-maximum-sum-of-two-non-overlapping-subarrays) |
 | [1035-uncrossed-lines](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1035-uncrossed-lines) |
+| [1048-longest-string-chain](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1048-longest-string-chain) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1278-palindrome-partitioning-iii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1278-palindrome-partitioning-iii) |
 | [1301-number-of-paths-with-max-score](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1301-number-of-paths-with-max-score) |
@@ -289,6 +291,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0763-partition-labels](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0763-partition-labels) |
 | [0873-length-of-longest-fibonacci-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0873-length-of-longest-fibonacci-subsequence) |
 | [1010-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1010-pairs-of-songs-with-total-durations-divisible-by-60) |
+| [1048-longest-string-chain](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1048-longest-string-chain) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1338-reduce-array-size-to-the-half](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1338-reduce-array-size-to-the-half) |
 | [1436-destination-city](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1436-destination-city) |
@@ -329,6 +332,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0621-task-scheduler](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0621-task-scheduler) |
 | [0826-most-profit-assigning-work](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0826-most-profit-assigning-work) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0945-minimum-increment-to-make-array-unique) |
+| [1048-longest-string-chain](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1048-longest-string-chain) |
 | [1338-reduce-array-size-to-the-half](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1338-reduce-array-size-to-the-half) |
 | [1433-check-if-a-string-can-break-another-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1433-check-if-a-string-can-break-another-string) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
@@ -374,6 +378,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0925-long-pressed-name](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0925-long-pressed-name) |
 | [0955-delete-columns-to-make-sorted-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0955-delete-columns-to-make-sorted-ii) |
 | [0960-delete-columns-to-make-sorted-iii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0960-delete-columns-to-make-sorted-iii) |
+| [1048-longest-string-chain](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1048-longest-string-chain) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
@@ -413,6 +418,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0763-partition-labels](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0763-partition-labels) |
 | [0826-most-profit-assigning-work](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0826-most-profit-assigning-work) |
 | [0925-long-pressed-name](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0925-long-pressed-name) |
+| [1048-longest-string-chain](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1048-longest-string-chain) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2396-strictly-palindromic-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2396-strictly-palindromic-number) |
