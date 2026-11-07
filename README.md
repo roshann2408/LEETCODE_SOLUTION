@@ -156,6 +156,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [3397-maximum-number-of-distinct-elements-after-operations](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3397-maximum-number-of-distinct-elements-after-operations) |
 | [3483-unique-3-digit-even-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3483-unique-3-digit-even-numbers) |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3487-maximum-unique-subarray-sum-after-deletion) |
+| [3494-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3494-find-the-minimum-amount-of-time-to-brew-potions) |
 | [3531-count-covered-buildings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3531-count-covered-buildings) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3566-partition-array-into-two-equal-product-subsets](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3566-partition-array-into-two-equal-product-subsets) |
@@ -280,6 +281,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2289-steps-to-make-array-non-decreasing](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2289-steps-to-make-array-non-decreasing) |
 | [2365-task-scheduler-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2365-task-scheduler-ii) |
 | [3271-hash-divided-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3271-hash-divided-string) |
+| [3494-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3494-find-the-minimum-amount-of-time-to-brew-potions) |
 | [3498-reverse-degree-of-a-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Hash Table
@@ -453,6 +455,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2420-find-all-good-indices](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2420-find-all-good-indices) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2845-count-of-interesting-subarrays](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2845-count-of-interesting-subarrays) |
+| [3494-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3494-find-the-minimum-amount-of-time-to-brew-potions) |
 | [3788-maximum-score-of-a-split](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3788-maximum-score-of-a-split) |
 ## Geometry
 |  |
