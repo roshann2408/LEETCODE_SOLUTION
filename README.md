@@ -200,6 +200,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1553-minimum-number-of-days-to-eat-n-oranges](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1553-minimum-number-of-days-to-eat-n-oranges) |
 | [1567-maximum-length-of-subarray-with-positive-product](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1567-maximum-length-of-subarray-with-positive-product) |
 | [1626-best-team-with-no-conflicts](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1626-best-team-with-no-conflicts) |
+| [1668-maximum-repeating-substring](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1668-maximum-repeating-substring) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [1691-maximum-height-by-stacking-cuboids](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1691-maximum-height-by-stacking-cuboids) |
 | [1745-palindrome-partitioning-iv](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1745-palindrome-partitioning-iv) |
@@ -390,6 +391,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1447-simplified-fractions](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1447-simplified-fractions) |
 | [1540-can-convert-string-in-k-moves](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1540-can-convert-string-in-k-moves) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1668-maximum-repeating-substring](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1668-maximum-repeating-substring) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1745-palindrome-partitioning-iv](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1745-palindrome-partitioning-iv) |
 | [1796-second-largest-digit-in-a-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1796-second-largest-digit-in-a-string) |
@@ -679,4 +681,8 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 |  |
 | ------- |
 | [1952-three-divisors](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1952-three-divisors) |
+## String Matching
+|  |
+| ------- |
+| [1668-maximum-repeating-substring](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1668-maximum-repeating-substring) |
 <!---LeetCode Topics End-->
