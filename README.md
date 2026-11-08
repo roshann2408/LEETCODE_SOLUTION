@@ -134,6 +134,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2420-find-all-good-indices](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2420-find-all-good-indices) |
 | [2435-paths-in-matrix-whose-sum-is-divisible-by-k](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2435-paths-in-matrix-whose-sum-is-divisible-by-k) |
 | [2451-odd-string-difference](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2451-odd-string-difference) |
+| [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2482-difference-between-ones-and-zeros-in-row-and-column) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2560-house-robber-iv](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2560-house-robber-iv) |
 | [2575-find-the-divisibility-array-of-a-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2575-find-the-divisibility-array-of-a-string) |
@@ -282,6 +283,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2257-count-unguarded-cells-in-the-grid](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2257-count-unguarded-cells-in-the-grid) |
 | [2289-steps-to-make-array-non-decreasing](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2289-steps-to-make-array-non-decreasing) |
 | [2365-task-scheduler-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2365-task-scheduler-ii) |
+| [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2482-difference-between-ones-and-zeros-in-row-and-column) |
 | [3271-hash-divided-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3271-hash-divided-string) |
 | [3494-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3494-find-the-minimum-amount-of-time-to-brew-potions) |
 | [3498-reverse-degree-of-a-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3498-reverse-degree-of-a-string) |
@@ -446,6 +448,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2257-count-unguarded-cells-in-the-grid](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2257-count-unguarded-cells-in-the-grid) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2435-paths-in-matrix-whose-sum-is-divisible-by-k](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2435-paths-in-matrix-whose-sum-is-divisible-by-k) |
+| [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2482-difference-between-ones-and-zeros-in-row-and-column) |
 | [2614-prime-in-diagonal](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2614-prime-in-diagonal) |
 | [2661-first-completely-painted-row-or-column](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2661-first-completely-painted-row-or-column) |
 ## Polygons
