@@ -63,6 +63,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | ------- |
 | [0041-first-missing-positive](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0041-first-missing-positive) |
 | [0134-gas-station](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0134-gas-station) |
+| [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0221-maximal-square](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0221-maximal-square) |
 | [0300-longest-increasing-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0300-longest-increasing-subsequence) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0329-longest-increasing-path-in-a-matrix) |
@@ -475,6 +476,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 ## Binary Search
 |  |
 | ------- |
+| [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0300-longest-increasing-subsequence) |
 | [0611-valid-triangle-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0611-valid-triangle-number) |
 | [0633-sum-of-square-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0633-sum-of-square-numbers) |
