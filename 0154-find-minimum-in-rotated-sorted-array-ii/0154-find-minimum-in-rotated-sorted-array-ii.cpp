@@ -12,10 +12,7 @@ public:
                 low++;
                 high--;
             }
-            else if (low==high){
-                ans=min(ans,nums[low]);
-                break;
-            }
+
             else if(nums[low]<=nums[mid]){
               ans=min(ans,nums[low]);
               low=mid+1;
