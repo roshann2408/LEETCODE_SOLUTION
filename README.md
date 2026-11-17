@@ -171,6 +171,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
 | [3788-maximum-score-of-a-split](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3788-maximum-score-of-a-split) |
 | [3880-minimum-absolute-difference-between-two-values](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3880-minimum-absolute-difference-between-two-values) |
+| [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3940-limit-occurrences-in-sorted-array) |
 | [4032-longest-subarray-with-at-most-k-distinct-prime-factors](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/4032-longest-subarray-with-at-most-k-distinct-prime-factors) |
 ## Dynamic Programming
@@ -442,6 +443,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2576-find-the-maximum-number-of-marked-indices](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2576-find-the-maximum-number-of-marked-indices) |
 | [2970-count-the-number-of-incremovable-subarrays-i](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2970-count-the-number-of-incremovable-subarrays-i) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3186-maximum-total-damage-with-spell-casting) |
+| [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3940-limit-occurrences-in-sorted-array) |
 ## Matrix
 |  |
