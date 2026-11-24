@@ -30,6 +30,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2750-ways-to-split-array-into-good-subarrays](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2750-ways-to-split-array-into-good-subarrays) |
 | [3024-type-of-triangle](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3024-type-of-triangle) |
 | [3115-maximum-prime-difference](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3115-maximum-prime-difference) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3560-find-minimum-log-transportation-cost](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3560-find-minimum-log-transportation-cost) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
@@ -159,6 +160,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3186-maximum-total-damage-with-spell-casting) |
 | [3351-sum-of-good-subsequences](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3351-sum-of-good-subsequences) |
 | [3397-maximum-number-of-distinct-elements-after-operations](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3397-maximum-number-of-distinct-elements-after-operations) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3483-unique-3-digit-even-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3483-unique-3-digit-even-numbers) |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3487-maximum-unique-subarray-sum-after-deletion) |
 | [3494-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3494-find-the-minimum-amount-of-time-to-brew-potions) |
@@ -277,6 +279,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1952-three-divisors](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1952-three-divisors) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2970-count-the-number-of-incremovable-subarrays-i](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2970-count-the-number-of-incremovable-subarrays-i) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3483-unique-3-digit-even-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3483-unique-3-digit-even-numbers) |
 | [3566-partition-array-into-two-equal-product-subsets](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3566-partition-array-into-two-equal-product-subsets) |
 | [3880-minimum-absolute-difference-between-two-values](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3880-minimum-absolute-difference-between-two-values) |
@@ -552,6 +555,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2134-minimum-swaps-to-group-all-1s-together-ii) |
 | [2747-count-zero-request-servers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2747-count-zero-request-servers) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3411-maximum-subarray-with-equal-products) |
 | [4032-longest-subarray-with-at-most-k-distinct-prime-factors](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/4032-longest-subarray-with-at-most-k-distinct-prime-factors) |
 ## Meet in the Middle
 |  |
@@ -665,6 +669,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2523-closest-prime-numbers-in-range](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2523-closest-prime-numbers-in-range) |
 | [2614-prime-in-diagonal](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2614-prime-in-diagonal) |
 | [3115-maximum-prime-difference](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3115-maximum-prime-difference) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3411-maximum-subarray-with-equal-products) |
 | [4032-longest-subarray-with-at-most-k-distinct-prime-factors](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/4032-longest-subarray-with-at-most-k-distinct-prime-factors) |
 ## Primality Test
 |  |
