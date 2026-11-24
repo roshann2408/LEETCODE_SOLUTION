@@ -16,6 +16,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0633-sum-of-square-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0633-sum-of-square-numbers) |
 | [0836-rectangle-overlap](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0836-rectangle-overlap) |
 | [1201-ugly-number-iii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1201-ugly-number-iii) |
+| [1352-product-of-the-last-k-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1352-product-of-the-last-k-numbers) |
 | [1447-simplified-fractions](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1447-simplified-fractions) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1814-count-nice-pairs-in-an-array) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1822-sign-of-the-product-of-an-array) |
@@ -98,6 +99,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1301-number-of-paths-with-max-score](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1301-number-of-paths-with-max-score) |
 | [1338-reduce-array-size-to-the-half](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1338-reduce-array-size-to-the-half) |
+| [1352-product-of-the-last-k-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1352-product-of-the-last-k-numbers) |
 | [1436-destination-city](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1436-destination-city) |
 | [1458-max-dot-product-of-two-subsequences](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1458-max-dot-product-of-two-subsequences) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
@@ -476,6 +478,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 ## Prefix Sum
 |  |
 | ------- |
+| [1352-product-of-the-last-k-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1352-product-of-the-last-k-numbers) |
 | [2121-intervals-between-identical-elements](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2121-intervals-between-identical-elements) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 | [2420-find-all-good-indices](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2420-find-all-good-indices) |
@@ -715,4 +718,12 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 |  |
 | ------- |
 | [1668-maximum-repeating-substring](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1668-maximum-repeating-substring) |
+## Design
+|  |
+| ------- |
+| [1352-product-of-the-last-k-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1352-product-of-the-last-k-numbers) |
+## Data Stream
+|  |
+| ------- |
+| [1352-product-of-the-last-k-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1352-product-of-the-last-k-numbers) |
 <!---LeetCode Topics End-->
