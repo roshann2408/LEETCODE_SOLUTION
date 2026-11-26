@@ -7,6 +7,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0231-power-of-two) |
+| [0241-different-ways-to-add-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0241-different-ways-to-add-parentheses) |
 | [0264-ugly-number-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0264-ugly-number-ii) |
 | [0342-power-of-four](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0342-power-of-four) |
 | [0396-rotate-function](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0396-rotate-function) |
@@ -55,6 +56,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0231-power-of-two) |
+| [0241-different-ways-to-add-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0241-different-ways-to-add-parentheses) |
 | [0342-power-of-four](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0342-power-of-four) |
 | [0394-decode-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0394-decode-string) |
 | [0486-predict-the-winner](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0486-predict-the-winner) |
@@ -187,6 +189,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0022-generate-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0022-generate-parentheses) |
 | [0072-edit-distance](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0072-edit-distance) |
 | [0221-maximal-square](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0221-maximal-square) |
+| [0241-different-ways-to-add-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0241-different-ways-to-add-parentheses) |
 | [0264-ugly-number-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0264-ugly-number-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0300-longest-increasing-subsequence) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0329-longest-increasing-path-in-a-matrix) |
@@ -393,6 +396,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0008-string-to-integer-atoi](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0008-string-to-integer-atoi) |
 | [0022-generate-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0022-generate-parentheses) |
 | [0072-edit-distance](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0072-edit-distance) |
+| [0241-different-ways-to-add-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0241-different-ways-to-add-parentheses) |
 | [0301-remove-invalid-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0301-remove-invalid-parentheses) |
 | [0394-decode-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0402-remove-k-digits) |
@@ -577,6 +581,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 ## Memoization
 |  |
 | ------- |
+| [0241-different-ways-to-add-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0241-different-ways-to-add-parentheses) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [1553-minimum-number-of-days-to-eat-n-oranges](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1553-minimum-number-of-days-to-eat-n-oranges) |
 ## Divide and Conquer
@@ -607,6 +612,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0022-generate-parentheses) |
+| [0241-different-ways-to-add-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0241-different-ways-to-add-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0921-minimum-add-to-make-parentheses-valid) |
