@@ -31,6 +31,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2750-ways-to-split-array-into-good-subarrays](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2750-ways-to-split-array-into-good-subarrays) |
 | [3024-type-of-triangle](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3024-type-of-triangle) |
 | [3115-maximum-prime-difference](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3115-maximum-prime-difference) |
+| [3360-stone-removal-game](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3560-find-minimum-log-transportation-cost](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3560-find-minimum-log-transportation-cost) |
@@ -298,6 +299,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2482-difference-between-ones-and-zeros-in-row-and-column) |
 | [2751-robot-collisions](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2751-robot-collisions) |
 | [3271-hash-divided-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3271-hash-divided-string) |
+| [3360-stone-removal-game](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3360-stone-removal-game) |
 | [3494-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3494-find-the-minimum-amount-of-time-to-brew-potions) |
 | [3498-reverse-degree-of-a-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3561-resulting-string-after-adjacent-removals) |
