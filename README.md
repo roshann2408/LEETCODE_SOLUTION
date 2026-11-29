@@ -98,6 +98,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1035-uncrossed-lines](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1035-uncrossed-lines) |
 | [1048-longest-string-chain](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1048-longest-string-chain) |
 | [1053-previous-permutation-with-one-swap](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1053-previous-permutation-with-one-swap) |
+| [1124-longest-well-performing-interval](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1124-longest-well-performing-interval) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1301-number-of-paths-with-max-score](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1301-number-of-paths-with-max-score) |
@@ -316,6 +317,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0873-length-of-longest-fibonacci-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0873-length-of-longest-fibonacci-subsequence) |
 | [1010-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1010-pairs-of-songs-with-total-durations-divisible-by-60) |
 | [1048-longest-string-chain](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1048-longest-string-chain) |
+| [1124-longest-well-performing-interval](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1124-longest-well-performing-interval) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1338-reduce-array-size-to-the-half](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1338-reduce-array-size-to-the-half) |
 | [1436-destination-city](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1436-destination-city) |
@@ -484,6 +486,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 ## Prefix Sum
 |  |
 | ------- |
+| [1124-longest-well-performing-interval](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1124-longest-well-performing-interval) |
 | [1352-product-of-the-last-k-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1352-product-of-the-last-k-numbers) |
 | [2121-intervals-between-identical-elements](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2121-intervals-between-identical-elements) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
@@ -542,6 +545,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1003-check-if-word-is-valid-after-substitutions) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
+| [1124-longest-well-performing-interval](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1124-longest-well-performing-interval) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
@@ -668,6 +672,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | ------- |
 | [0402-remove-k-digits](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0402-remove-k-digits) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0581-shortest-unsorted-continuous-subarray) |
+| [1124-longest-well-performing-interval](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1124-longest-well-performing-interval) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [1673-find-the-most-competitive-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1673-find-the-most-competitive-subsequence) |
 | [2289-steps-to-make-array-non-decreasing](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2289-steps-to-make-array-non-decreasing) |
