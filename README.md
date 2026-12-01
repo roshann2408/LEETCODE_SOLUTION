@@ -537,6 +537,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 ## Stack
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0155-min-stack) |
 | [0394-decode-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0402-remove-k-digits) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0581-shortest-unsorted-continuous-subarray) |
@@ -734,6 +735,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0155-min-stack) |
 | [1352-product-of-the-last-k-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1352-product-of-the-last-k-numbers) |
 ## Data Stream
 |  |
