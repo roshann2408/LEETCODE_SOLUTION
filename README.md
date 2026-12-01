@@ -543,6 +543,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0678-valid-parenthesis-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0856-score-of-parentheses) |
+| [0901-online-stock-span](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1003-check-if-word-is-valid-after-substitutions) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
@@ -673,6 +674,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | ------- |
 | [0402-remove-k-digits](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0402-remove-k-digits) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0581-shortest-unsorted-continuous-subarray) |
+| [0901-online-stock-span](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0901-online-stock-span) |
 | [1124-longest-well-performing-interval](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1124-longest-well-performing-interval) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [1673-find-the-most-competitive-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1673-find-the-most-competitive-subsequence) |
@@ -736,9 +738,11 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0155-min-stack) |
+| [0901-online-stock-span](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0901-online-stock-span) |
 | [1352-product-of-the-last-k-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1352-product-of-the-last-k-numbers) |
 ## Data Stream
 |  |
 | ------- |
+| [0901-online-stock-span](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0901-online-stock-span) |
 | [1352-product-of-the-last-k-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1352-product-of-the-last-k-numbers) |
 <!---LeetCode Topics End-->
