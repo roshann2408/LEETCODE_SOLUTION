@@ -183,6 +183,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [3880-minimum-absolute-difference-between-two-values](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3880-minimum-absolute-difference-between-two-values) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3940-limit-occurrences-in-sorted-array) |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [4032-longest-subarray-with-at-most-k-distinct-prime-factors](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/4032-longest-subarray-with-at-most-k-distinct-prime-factors) |
 ## Dynamic Programming
 |  |
@@ -232,6 +233,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [3351-sum-of-good-subsequences](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3351-sum-of-good-subsequences) |
 | [3557-find-maximum-number-of-non-intersecting-substrings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3557-find-maximum-number-of-non-intersecting-substrings) |
 | [3693-climbing-stairs-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3693-climbing-stairs-ii) |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Longest Common Subsequence
 |  |
 | ------- |
@@ -281,6 +283,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Enumeration
 |  |
 | ------- |
