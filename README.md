@@ -24,6 +24,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1922-count-good-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1922-count-good-numbers) |
 | [1952-three-divisors](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1952-three-divisors) |
 | [1954-minimum-garden-perimeter-to-collect-enough-apples](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1954-minimum-garden-perimeter-to-collect-enough-apples) |
+| [2344-minimum-deletions-to-make-array-divisible](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2344-minimum-deletions-to-make-array-divisible) |
 | [2396-strictly-palindromic-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2396-strictly-palindromic-number) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2523-closest-prime-numbers-in-range](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2523-closest-prime-numbers-in-range) |
@@ -136,6 +137,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2275-largest-combination-with-bitwise-and-greater-than-zero) |
 | [2289-steps-to-make-array-non-decreasing](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2289-steps-to-make-array-non-decreasing) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2344-minimum-deletions-to-make-array-divisible](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2344-minimum-deletions-to-make-array-divisible) |
 | [2365-task-scheduler-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2365-task-scheduler-ii) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 | [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2419-longest-subarray-with-maximum-bitwise-and) |
@@ -377,6 +379,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2274-maximum-consecutive-floors-without-special-floors](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2274-maximum-consecutive-floors-without-special-floors) |
 | [2285-maximum-total-importance-of-roads](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2285-maximum-total-importance-of-roads) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2344-minimum-deletions-to-make-array-divisible](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2344-minimum-deletions-to-make-array-divisible) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2576-find-the-maximum-number-of-marked-indices](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2576-find-the-maximum-number-of-marked-indices) |
 | [2747-count-zero-request-servers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2747-count-zero-request-servers) |
@@ -671,6 +674,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1962-remove-stones-to-minimize-the-total](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2285-maximum-total-importance-of-roads](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2285-maximum-total-importance-of-roads) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2344-minimum-deletions-to-make-array-divisible](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2344-minimum-deletions-to-make-array-divisible) |
 ## Ordered Set
 |  |
 | ------- |
@@ -695,6 +699,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1201-ugly-number-iii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1201-ugly-number-iii) |
 | [1447-simplified-fractions](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1447-simplified-fractions) |
 | [1952-three-divisors](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1952-three-divisors) |
+| [2344-minimum-deletions-to-make-array-divisible](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2344-minimum-deletions-to-make-array-divisible) |
 | [2523-closest-prime-numbers-in-range](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2523-closest-prime-numbers-in-range) |
 | [2614-prime-in-diagonal](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2614-prime-in-diagonal) |
 | [3115-maximum-prime-difference](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3115-maximum-prime-difference) |
@@ -727,11 +732,13 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | ------- |
 | [1201-ugly-number-iii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1201-ugly-number-iii) |
 | [1447-simplified-fractions](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1447-simplified-fractions) |
+| [2344-minimum-deletions-to-make-array-divisible](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2344-minimum-deletions-to-make-array-divisible) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1201-ugly-number-iii) |
 | [1447-simplified-fractions](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1447-simplified-fractions) |
+| [2344-minimum-deletions-to-make-array-divisible](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2344-minimum-deletions-to-make-array-divisible) |
 ## Inclusion-Exclusion Principle
 |  |
 | ------- |
