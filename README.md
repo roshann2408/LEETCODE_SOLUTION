@@ -136,6 +136,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2274-maximum-consecutive-floors-without-special-floors](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2274-maximum-consecutive-floors-without-special-floors) |
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2275-largest-combination-with-bitwise-and-greater-than-zero) |
 | [2289-steps-to-make-array-non-decreasing](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2289-steps-to-make-array-non-decreasing) |
+| [2295-replace-elements-in-an-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2295-replace-elements-in-an-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2344-minimum-deletions-to-make-array-divisible) |
 | [2365-task-scheduler-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2365-task-scheduler-ii) |
@@ -307,6 +308,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2120-execution-of-all-suffix-instructions-staying-in-a-grid](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2120-execution-of-all-suffix-instructions-staying-in-a-grid) |
 | [2257-count-unguarded-cells-in-the-grid](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2257-count-unguarded-cells-in-the-grid) |
 | [2289-steps-to-make-array-non-decreasing](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2289-steps-to-make-array-non-decreasing) |
+| [2295-replace-elements-in-an-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2295-replace-elements-in-an-array) |
 | [2365-task-scheduler-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2365-task-scheduler-ii) |
 | [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2482-difference-between-ones-and-zeros-in-row-and-column) |
 | [2751-robot-collisions](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2751-robot-collisions) |
@@ -339,6 +341,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2121-intervals-between-identical-elements](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2121-intervals-between-identical-elements) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2275-largest-combination-with-bitwise-and-greater-than-zero) |
+| [2295-replace-elements-in-an-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2295-replace-elements-in-an-array) |
 | [2365-task-scheduler-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2365-task-scheduler-ii) |
 | [2451-odd-string-difference](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2451-odd-string-difference) |
 | [2661-first-completely-painted-row-or-column](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2661-first-completely-painted-row-or-column) |
