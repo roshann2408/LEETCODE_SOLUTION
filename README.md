@@ -84,6 +84,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0621-task-scheduler](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0621-task-scheduler) |
 | [0624-maximum-distance-in-arrays](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0624-maximum-distance-in-arrays) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0673-number-of-longest-increasing-subsequence) |
+| [0706-design-hashmap](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0706-design-hashmap) |
 | [0826-most-profit-assigning-work](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0826-most-profit-assigning-work) |
 | [0849-maximize-distance-to-closest-person](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0849-maximize-distance-to-closest-person) |
 | [0873-length-of-longest-fibonacci-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0873-length-of-longest-fibonacci-subsequence) |
@@ -323,6 +324,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0041-first-missing-positive](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0041-first-missing-positive) |
 | [0264-ugly-number-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0264-ugly-number-ii) |
 | [0621-task-scheduler](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0621-task-scheduler) |
+| [0706-design-hashmap](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0706-design-hashmap) |
 | [0763-partition-labels](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0763-partition-labels) |
 | [0873-length-of-longest-fibonacci-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0873-length-of-longest-fibonacci-subsequence) |
 | [1010-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1010-pairs-of-songs-with-total-durations-divisible-by-60) |
@@ -685,6 +687,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 ## Linked List
 |  |
 | ------- |
+| [0706-design-hashmap](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0706-design-hashmap) |
 | [2289-steps-to-make-array-non-decreasing](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2289-steps-to-make-array-non-decreasing) |
 ## Monotonic Stack
 |  |
@@ -758,6 +761,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0155-min-stack) |
+| [0706-design-hashmap](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0706-design-hashmap) |
 | [0901-online-stock-span](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0901-online-stock-span) |
 | [1352-product-of-the-last-k-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1352-product-of-the-last-k-numbers) |
 ## Data Stream
@@ -765,4 +769,8 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | ------- |
 | [0901-online-stock-span](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0901-online-stock-span) |
 | [1352-product-of-the-last-k-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1352-product-of-the-last-k-numbers) |
+## Hash Function
+|  |
+| ------- |
+| [0706-design-hashmap](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0706-design-hashmap) |
 <!---LeetCode Topics End-->
