@@ -286,6 +286,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [3397-maximum-number-of-distinct-elements-after-operations](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3397-maximum-number-of-distinct-elements-after-operations) |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3487-maximum-unique-subarray-sum-after-deletion) |
 | [3557-find-maximum-number-of-non-intersecting-substrings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3557-find-maximum-number-of-non-intersecting-substrings) |
+| [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -299,6 +300,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [3411-maximum-subarray-with-equal-products](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3483-unique-3-digit-even-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3483-unique-3-digit-even-numbers) |
 | [3566-partition-array-into-two-equal-product-subsets](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3566-partition-array-into-two-equal-product-subsets) |
+| [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3880-minimum-absolute-difference-between-two-values](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3880-minimum-absolute-difference-between-two-values) |
 ## Simulation
 |  |
@@ -359,6 +361,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3487-maximum-unique-subarray-sum-after-deletion) |
 | [3531-count-covered-buildings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3531-count-covered-buildings) |
 | [3557-find-maximum-number-of-non-intersecting-substrings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3557-find-maximum-number-of-non-intersecting-substrings) |
+| [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
 | [3941-password-strength](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3941-password-strength) |
@@ -407,6 +410,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1814-count-nice-pairs-in-an-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1814-count-nice-pairs-in-an-array) |
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2275-largest-combination-with-bitwise-and-greater-than-zero) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3186-maximum-total-damage-with-spell-casting) |
+| [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 ## String
 |  |
 | ------- |
@@ -458,6 +462,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [3498-reverse-degree-of-a-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3498-reverse-degree-of-a-string) |
 | [3557-find-maximum-number-of-non-intersecting-substrings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3557-find-maximum-number-of-non-intersecting-substrings) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3941-password-strength](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3941-password-strength) |
 ## Two Pointers
