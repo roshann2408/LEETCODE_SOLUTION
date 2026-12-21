@@ -129,6 +129,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1817-finding-the-users-active-minutes](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1817-finding-the-users-active-minutes) |
 | [1818-minimum-absolute-sum-difference](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1818-minimum-absolute-sum-difference) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1822-sign-of-the-product-of-an-array) |
+| [1861-rotating-the-box](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1861-rotating-the-box) |
 | [1920-build-array-from-permutation](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1920-build-array-from-permutation) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -485,6 +486,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1048-longest-string-chain](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1048-longest-string-chain) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [1768-merge-strings-alternately](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1768-merge-strings-alternately) |
+| [1861-rotating-the-box](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1861-rotating-the-box) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2396-strictly-palindromic-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2396-strictly-palindromic-number) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -501,6 +503,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1301-number-of-paths-with-max-score](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1301-number-of-paths-with-max-score) |
 | [1572-matrix-diagonal-sum](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1672-richest-customer-wealth) |
+| [1861-rotating-the-box](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1861-rotating-the-box) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2257-count-unguarded-cells-in-the-grid](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2257-count-unguarded-cells-in-the-grid) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
