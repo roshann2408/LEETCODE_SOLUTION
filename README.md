@@ -25,6 +25,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1922-count-good-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1922-count-good-numbers) |
 | [1952-three-divisors](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1952-three-divisors) |
 | [1954-minimum-garden-perimeter-to-collect-enough-apples](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1954-minimum-garden-perimeter-to-collect-enough-apples) |
+| [2217-find-palindrome-with-fixed-length](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2217-find-palindrome-with-fixed-length) |
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2344-minimum-deletions-to-make-array-divisible) |
 | [2396-strictly-palindromic-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2396-strictly-palindromic-number) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2520-count-the-digits-that-divide-a-number) |
@@ -133,6 +134,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2121-intervals-between-identical-elements](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2121-intervals-between-identical-elements) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2134-minimum-swaps-to-group-all-1s-together-ii) |
+| [2217-find-palindrome-with-fixed-length](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2217-find-palindrome-with-fixed-length) |
 | [2257-count-unguarded-cells-in-the-grid](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2257-count-unguarded-cells-in-the-grid) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2274-maximum-consecutive-floors-without-special-floors](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2274-maximum-consecutive-floors-without-special-floors) |
