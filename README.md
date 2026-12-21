@@ -14,6 +14,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0486-predict-the-winner) |
+| [0564-find-the-closest-palindrome](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0564-find-the-closest-palindrome) |
 | [0633-sum-of-square-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0633-sum-of-square-numbers) |
 | [0836-rectangle-overlap](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0836-rectangle-overlap) |
 | [1201-ugly-number-iii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1201-ugly-number-iii) |
@@ -426,6 +427,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0301-remove-invalid-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0301-remove-invalid-parentheses) |
 | [0394-decode-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0402-remove-k-digits) |
+| [0564-find-the-closest-palindrome](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0564-find-the-closest-palindrome) |
 | [0678-valid-parenthesis-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0678-valid-parenthesis-string) |
 | [0763-partition-labels](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0763-partition-labels) |
 | [0856-score-of-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0856-score-of-parentheses) |
