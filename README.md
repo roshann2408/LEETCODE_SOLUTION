@@ -213,6 +213,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0873-length-of-longest-fibonacci-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0873-length-of-longest-fibonacci-subsequence) |
 | [0898-bitwise-ors-of-subarrays](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0898-bitwise-ors-of-subarrays) |
 | [0918-maximum-sum-circular-subarray](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0918-maximum-sum-circular-subarray) |
+| [0935-knight-dialer](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0935-knight-dialer) |
 | [0956-tallest-billboard](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0956-tallest-billboard) |
 | [0960-delete-columns-to-make-sorted-iii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0960-delete-columns-to-make-sorted-iii) |
 | [1024-video-stitching](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1024-video-stitching) |
