@@ -291,6 +291,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2789-largest-element-in-an-array-after-merge-operations](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2789-largest-element-in-an-array-after-merge-operations) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3106-lexicographically-smallest-string-after-operations-with-constraint](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3106-lexicographically-smallest-string-after-operations-with-constraint) |
+| [3228-maximum-number-of-operations-to-move-ones-to-the-end](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3228-maximum-number-of-operations-to-move-ones-to-the-end) |
 | [3397-maximum-number-of-distinct-elements-after-operations](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3397-maximum-number-of-distinct-elements-after-operations) |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3487-maximum-unique-subarray-sum-after-deletion) |
 | [3557-find-maximum-number-of-non-intersecting-substrings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3557-find-maximum-number-of-non-intersecting-substrings) |
@@ -420,6 +421,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1814-count-nice-pairs-in-an-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1814-count-nice-pairs-in-an-array) |
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2275-largest-combination-with-bitwise-and-greater-than-zero) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3186-maximum-total-damage-with-spell-casting) |
+| [3228-maximum-number-of-operations-to-move-ones-to-the-end](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3228-maximum-number-of-operations-to-move-ones-to-the-end) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 ## String
 |  |
@@ -471,6 +473,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2663-lexicographically-smallest-beautiful-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2663-lexicographically-smallest-beautiful-string) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3106-lexicographically-smallest-string-after-operations-with-constraint](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3106-lexicographically-smallest-string-after-operations-with-constraint) |
+| [3228-maximum-number-of-operations-to-move-ones-to-the-end](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3228-maximum-number-of-operations-to-move-ones-to-the-end) |
 | [3271-hash-divided-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3271-hash-divided-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3498-reverse-degree-of-a-string) |
 | [3557-find-maximum-number-of-non-intersecting-substrings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3557-find-maximum-number-of-non-intersecting-substrings) |
