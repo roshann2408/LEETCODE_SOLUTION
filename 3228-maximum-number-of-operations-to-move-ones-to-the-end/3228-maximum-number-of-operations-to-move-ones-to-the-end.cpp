@@ -13,7 +13,6 @@ public:
                 ans += ones;
             }
         }
-
         return ans;
     }
 };
