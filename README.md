@@ -136,6 +136,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1962-remove-stones-to-minimize-the-total](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2121-intervals-between-identical-elements](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2121-intervals-between-identical-elements) |
+| [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2134-minimum-swaps-to-group-all-1s-together-ii) |
 | [2217-find-palindrome-with-fixed-length](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2217-find-palindrome-with-fixed-length) |
@@ -283,6 +284,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1974-minimum-time-to-type-word-using-special-typewriter) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2285-maximum-total-importance-of-roads](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2285-maximum-total-importance-of-roads) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -358,6 +360,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1817-finding-the-users-active-minutes](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1817-finding-the-users-active-minutes) |
 | [2048-next-greater-numerically-balanced-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2048-next-greater-numerically-balanced-number) |
 | [2121-intervals-between-identical-elements](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2121-intervals-between-identical-elements) |
+| [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2275-largest-combination-with-bitwise-and-greater-than-zero) |
 | [2295-replace-elements-in-an-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2295-replace-elements-in-an-array) |
@@ -426,6 +429,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1684-count-the-number-of-consistent-strings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1814-count-nice-pairs-in-an-array) |
 | [2048-next-greater-numerically-balanced-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2048-next-greater-numerically-balanced-number) |
+| [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2275-largest-combination-with-bitwise-and-greater-than-zero) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3186-maximum-total-damage-with-spell-casting) |
 | [3228-maximum-number-of-operations-to-move-ones-to-the-end](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3228-maximum-number-of-operations-to-move-ones-to-the-end) |
@@ -469,6 +473,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2120-execution-of-all-suffix-instructions-staying-in-a-grid](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2120-execution-of-all-suffix-instructions-staying-in-a-grid) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2288-apply-discount-to-prices](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2288-apply-discount-to-prices) |
 | [2370-longest-ideal-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2370-longest-ideal-subsequence) |
