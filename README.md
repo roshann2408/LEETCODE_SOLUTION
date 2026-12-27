@@ -55,6 +55,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1684-count-the-number-of-consistent-strings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1684-count-the-number-of-consistent-strings) |
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2275-largest-combination-with-bitwise-and-greater-than-zero) |
 | [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2419-longest-subarray-with-maximum-bitwise-and) |
+| [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3566-partition-array-into-two-equal-product-subsets](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3566-partition-array-into-two-equal-product-subsets) |
 ## Recursion
@@ -159,6 +160,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2575-find-the-divisibility-array-of-a-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2575-find-the-divisibility-array-of-a-string) |
 | [2576-find-the-maximum-number-of-marked-indices](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2576-find-the-maximum-number-of-marked-indices) |
 | [2614-prime-in-diagonal](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2614-prime-in-diagonal) |
+| [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2661-first-completely-painted-row-or-column](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2661-first-completely-painted-row-or-column) |
 | [2670-find-the-distinct-difference-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2670-find-the-distinct-difference-array) |
 | [2747-count-zero-request-servers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2747-count-zero-request-servers) |
@@ -362,6 +364,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2365-task-scheduler-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2365-task-scheduler-ii) |
 | [2370-longest-ideal-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2370-longest-ideal-subsequence) |
 | [2451-odd-string-difference](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2451-odd-string-difference) |
+| [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2661-first-completely-painted-row-or-column](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2661-first-completely-painted-row-or-column) |
 | [2670-find-the-distinct-difference-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2670-find-the-distinct-difference-array) |
 | [2747-count-zero-request-servers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2747-count-zero-request-servers) |
