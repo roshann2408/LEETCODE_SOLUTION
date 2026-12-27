@@ -3,17 +3,20 @@ public:
     vector<int> findThePrefixCommonArray(vector<int>& A, vector<int>& B) {
         int n = A.size();
 
-        vector<int> freq(n+1,0);
-        int common = 0;
+        unordered_map<int, int> mpA, mpB;
         vector<int> ans;
 
-        for(int i=0;i<n;i++) {
-            freq[A[i]]++;
-            if(freq[A[i]] == 2) common++;
+        for(int i = 0; i < n; i++) {
+            mpA[A[i]]++;
+            mpB[B[i]]++;
 
-            freq[B[i]]++;
-            if(freq[B[i]] == 2) common++;
+            int common = 0;
 
+            for(auto it : mpA) {
+                if(mpB[it.first] > 0) {
+                    common++;
+                }
+            }
             ans.push_back(common);
         }
         return ans;
