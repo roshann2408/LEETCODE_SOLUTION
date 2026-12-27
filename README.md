@@ -26,6 +26,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1922-count-good-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1922-count-good-numbers) |
 | [1952-three-divisors](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1952-three-divisors) |
 | [1954-minimum-garden-perimeter-to-collect-enough-apples](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1954-minimum-garden-perimeter-to-collect-enough-apples) |
+| [2048-next-greater-numerically-balanced-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2048-next-greater-numerically-balanced-number) |
 | [2217-find-palindrome-with-fixed-length](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2217-find-palindrome-with-fixed-length) |
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2344-minimum-deletions-to-make-array-divisible) |
 | [2396-strictly-palindromic-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2396-strictly-palindromic-number) |
@@ -304,6 +305,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 |  |
 | ------- |
 | [1952-three-divisors](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1952-three-divisors) |
+| [2048-next-greater-numerically-balanced-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2048-next-greater-numerically-balanced-number) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2970-count-the-number-of-incremovable-subarrays-i](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2970-count-the-number-of-incremovable-subarrays-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -352,6 +354,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1796-second-largest-digit-in-a-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1796-second-largest-digit-in-a-string) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1814-count-nice-pairs-in-an-array) |
 | [1817-finding-the-users-active-minutes](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1817-finding-the-users-active-minutes) |
+| [2048-next-greater-numerically-balanced-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2048-next-greater-numerically-balanced-number) |
 | [2121-intervals-between-identical-elements](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2121-intervals-between-identical-elements) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2275-largest-combination-with-bitwise-and-greater-than-zero) |
@@ -419,6 +422,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1814-count-nice-pairs-in-an-array) |
+| [2048-next-greater-numerically-balanced-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2048-next-greater-numerically-balanced-number) |
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2275-largest-combination-with-bitwise-and-greater-than-zero) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3186-maximum-total-damage-with-spell-casting) |
 | [3228-maximum-number-of-operations-to-move-ones-to-the-end](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3228-maximum-number-of-operations-to-move-ones-to-the-end) |
@@ -693,6 +697,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | ------- |
 | [0022-generate-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0022-generate-parentheses) |
 | [0301-remove-invalid-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0301-remove-invalid-parentheses) |
+| [2048-next-greater-numerically-balanced-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2048-next-greater-numerically-balanced-number) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
