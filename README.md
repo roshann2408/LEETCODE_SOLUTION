@@ -155,6 +155,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2435-paths-in-matrix-whose-sum-is-divisible-by-k](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2435-paths-in-matrix-whose-sum-is-divisible-by-k) |
 | [2451-odd-string-difference](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2451-odd-string-difference) |
 | [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2482-difference-between-ones-and-zeros-in-row-and-column) |
+| [2491-divide-players-into-teams-of-equal-skill](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2491-divide-players-into-teams-of-equal-skill) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2560-house-robber-iv](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2560-house-robber-iv) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -367,6 +368,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2365-task-scheduler-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2365-task-scheduler-ii) |
 | [2370-longest-ideal-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2370-longest-ideal-subsequence) |
 | [2451-odd-string-difference](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2451-odd-string-difference) |
+| [2491-divide-players-into-teams-of-equal-skill](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2491-divide-players-into-teams-of-equal-skill) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2661-first-completely-painted-row-or-column](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2661-first-completely-painted-row-or-column) |
 | [2670-find-the-distinct-difference-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2670-find-the-distinct-difference-array) |
@@ -408,6 +410,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2285-maximum-total-importance-of-roads](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2285-maximum-total-importance-of-roads) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2344-minimum-deletions-to-make-array-divisible) |
+| [2491-divide-players-into-teams-of-equal-skill](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2491-divide-players-into-teams-of-equal-skill) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2576-find-the-maximum-number-of-marked-indices](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2576-find-the-maximum-number-of-marked-indices) |
 | [2747-count-zero-request-servers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2747-count-zero-request-servers) |
@@ -509,6 +512,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2396-strictly-palindromic-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2396-strictly-palindromic-number) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [2491-divide-players-into-teams-of-equal-skill](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2491-divide-players-into-teams-of-equal-skill) |
 | [2576-find-the-maximum-number-of-marked-indices](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2576-find-the-maximum-number-of-marked-indices) |
 | [2970-count-the-number-of-incremovable-subarrays-i](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2970-count-the-number-of-incremovable-subarrays-i) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3186-maximum-total-damage-with-spell-casting) |
