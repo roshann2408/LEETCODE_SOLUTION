@@ -198,6 +198,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3940-limit-occurrences-in-sorted-array) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4032-longest-subarray-with-at-most-k-distinct-prime-factors](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/4032-longest-subarray-with-at-most-k-distinct-prime-factors) |
 ## Dynamic Programming
 |  |
@@ -550,6 +551,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2845-count-of-interesting-subarrays](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2845-count-of-interesting-subarrays) |
 | [3494-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3494-find-the-minimum-amount-of-time-to-brew-potions) |
 | [3788-maximum-score-of-a-split](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3788-maximum-score-of-a-split) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Geometry
 |  |
 | ------- |
