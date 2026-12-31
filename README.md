@@ -480,6 +480,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2288-apply-discount-to-prices](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2288-apply-discount-to-prices) |
+| [2337-move-pieces-to-obtain-a-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2337-move-pieces-to-obtain-a-string) |
 | [2370-longest-ideal-subsequence](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2370-longest-ideal-subsequence) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 | [2451-odd-string-difference](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2451-odd-string-difference) |
@@ -511,6 +512,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [1768-merge-strings-alternately](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1768-merge-strings-alternately) |
 | [1861-rotating-the-box](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1861-rotating-the-box) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
+| [2337-move-pieces-to-obtain-a-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2337-move-pieces-to-obtain-a-string) |
 | [2396-strictly-palindromic-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2396-strictly-palindromic-number) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/2491-divide-players-into-teams-of-equal-skill) |
