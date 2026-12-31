@@ -451,6 +451,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0564-find-the-closest-palindrome](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0564-find-the-closest-palindrome) |
 | [0678-valid-parenthesis-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0678-valid-parenthesis-string) |
 | [0763-partition-labels](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0763-partition-labels) |
+| [0777-swap-adjacent-in-lr-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0777-swap-adjacent-in-lr-string) |
 | [0856-score-of-parentheses](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0925-long-pressed-name](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0925-long-pressed-name) |
@@ -505,6 +506,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [0611-valid-triangle-number](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0611-valid-triangle-number) |
 | [0633-sum-of-square-numbers](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0633-sum-of-square-numbers) |
 | [0763-partition-labels](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0763-partition-labels) |
+| [0777-swap-adjacent-in-lr-string](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0777-swap-adjacent-in-lr-string) |
 | [0826-most-profit-assigning-work](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0826-most-profit-assigning-work) |
 | [0925-long-pressed-name](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/0925-long-pressed-name) |
 | [1048-longest-string-chain](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/1048-longest-string-chain) |
