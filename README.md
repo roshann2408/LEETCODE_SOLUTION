@@ -200,6 +200,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4032-longest-subarray-with-at-most-k-distinct-prime-factors](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/4032-longest-subarray-with-at-most-k-distinct-prime-factors) |
+| [4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -389,6 +390,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
 | [3941-password-strength](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3941-password-strength) |
 | [4032-longest-subarray-with-at-most-k-distinct-prime-factors](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/4032-longest-subarray-with-at-most-k-distinct-prime-factors) |
+| [4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i) |
 ## Sorting
 |  |
 | ------- |
@@ -556,6 +558,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [3494-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3494-find-the-minimum-amount-of-time-to-brew-potions) |
 | [3788-maximum-score-of-a-split](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3788-maximum-score-of-a-split) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+| [4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i) |
 ## Geometry
 |  |
 | ------- |
