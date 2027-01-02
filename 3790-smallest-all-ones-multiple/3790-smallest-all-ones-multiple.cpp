@@ -1,9 +1,6 @@
 class Solution {
 public:
     int minAllOneMultiple(int k) {
-
-      
-
         int rem = 0;
 
         for(int i = 1; i <= k; i++) {
