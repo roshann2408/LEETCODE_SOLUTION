@@ -45,6 +45,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3790-smallest-all-ones-multiple](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3790-smallest-all-ones-multiple) |
 | [4032-longest-subarray-with-at-most-k-distinct-prime-factors](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/4032-longest-subarray-with-at-most-k-distinct-prime-factors) |
 ## Bit Manipulation
 |  |
@@ -388,6 +389,7 @@ LEETCODE SOLUTIONS FOR PRACTICE AND REVISION
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
+| [3790-smallest-all-ones-multiple](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3790-smallest-all-ones-multiple) |
 | [3941-password-strength](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/3941-password-strength) |
 | [4032-longest-subarray-with-at-most-k-distinct-prime-factors](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/4032-longest-subarray-with-at-most-k-distinct-prime-factors) |
 | [4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i](https://github.com/roshann2408/LEETCODE_SOLUTION/tree/master/4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i) |
